@@ -1,0 +1,74 @@
+version: 1
+disable_existing_loggers: false
+
+formatters:
+  standard:
+    format: "%(asctime)s [%(levelname)s] %(name)s: %(message)s"
+    datefmt: "%Y-%m-%d %H:%M:%S"
+
+  json:
+    class: pythonjsonlogger.jsonlogger.JsonFormatter
+    format: "%(asctime)s %(name)s %(levelname)s %(message)s"
+
+  metrics:
+    format: "%(asctime)s [METRIC] %(message)s"
+    datefmt: "%Y-%m-%d %H:%M:%S"
+
+handlers:
+  console:
+    class: logging.StreamHandler
+    level: INFO
+    formatter: standard
+    stream: ext://sys.stdout
+
+  file_app:
+    class: logging.handlers.RotatingFileHandler
+    level: DEBUG
+    formatter: standard
+    filename: logs/app.log
+    maxBytes: 10485760   # 10 MB
+    backupCount: 5
+    encoding: utf-8
+
+  file_metrics:
+    class: logging.handlers.RotatingFileHandler
+    level: DEBUG
+    formatter: json
+    filename: logs/metrics.jsonl
+    maxBytes: 52428800   # 50 MB
+    backupCount: 10
+    encoding: utf-8
+
+  file_errors:
+    class: logging.handlers.RotatingFileHandler
+    level: ERROR
+    formatter: standard
+    filename: logs/errors.log
+    maxBytes: 5242880    # 5 MB
+    backupCount: 3
+    encoding: utf-8
+
+loggers:
+  studysphere:
+    level: DEBUG
+    handlers: [console, file_app]
+    propagate: false
+
+  studysphere.metrics:
+    level: DEBUG
+    handlers: [file_metrics]
+    propagate: false
+
+  studysphere.rag:
+    level: DEBUG
+    handlers: [console, file_app]
+    propagate: false
+
+  studysphere.errors:
+    level: ERROR
+    handlers: [file_errors]
+    propagate: true
+
+root:
+  level: WARNING
+  handlers: [console]
