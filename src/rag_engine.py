@@ -287,11 +287,11 @@ def answer_query(
             + "\n\n"
         )
 
-    prompt = f"""Bạn là trợ lý học thuật. Trả lời câu hỏi dựa HOÀN TOÀN vào [Ngữ cảnh] bên dưới.
+    prompt = f"""Bạn là trợ lý học thuật. Dùng [Ngữ cảnh] bên dưới để trả lời câu hỏi.
 
 {history_block}QUY TẮC:
-1. Chỉ dùng thông tin trong [Ngữ cảnh]. Không dùng kiến thức bên ngoài.
-2. Nếu không có đủ thông tin, trả lời: "Tôi không tìm thấy thông tin này trong tài liệu hiện tại."
+1. Dựa vào thông tin trong [Ngữ cảnh]. Được phép áp dụng và suy luận từ nội dung đó vào tình huống cụ thể trong câu hỏi (ví dụ: áp dụng điều luật vào một tình huống, tính toán từ quy định đã nêu).
+2. Chỉ trả lời "Tôi không tìm thấy thông tin này trong tài liệu hiện tại." khi [Ngữ cảnh] hoàn toàn không liên quan đến câu hỏi. Khi đó bỏ qua quy tắc 3 và 4.
 3. Trích dẫn nguồn khi cần thiết: [Nguồn N]. Không cần trích dẫn mỗi câu.
 4. Kết thúc bằng **Nguồn:** liệt kê tên file và trang đã dùng.
 5. Ngôn ngữ: {lang_label}. Không trộn ngôn ngữ.
