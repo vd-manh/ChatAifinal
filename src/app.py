@@ -11,11 +11,10 @@ import streamlit as st
 from dotenv import load_dotenv
 
 # ── Paths ─────────────────────────────────────────────────────
-BASE_DIR       = Path(__file__).resolve().parent.parent
-STORAGE_PATH   = BASE_DIR / "data" / "storage"
-VECTOR_DB_PATH = str(BASE_DIR / "vector_db" / "studysphere_db")
-SQLITE_DB_PATH = str(BASE_DIR / "studysphere.db")
-
+BASE_DIR         = Path(__file__).resolve().parent.parent
+STORAGE_PATH     = BASE_DIR / "data" / "storage"
+VECTOR_DB_PATH   = str(BASE_DIR / "vector_db" / "studysphere_db")
+SQLITE_DB_PATH   = str(BASE_DIR / "studysphere.db")
 load_dotenv(BASE_DIR / ".env")
 load_dotenv(BASE_DIR / "src" / ".env", override=False)
 
@@ -26,12 +25,20 @@ st.set_page_config(
     initial_sidebar_state="expanded",
 )
 
+import json
+
 import database
+import legal_db_engine
 import rag_engine
 from get_yt_video import get_yt_video_link
 
 STORAGE_PATH.mkdir(parents=True, exist_ok=True)
 database.init_db(SQLITE_DB_PATH)
+
+# ── Topics config ─────────────────────────────────────────────
+_TOPICS_FILE = BASE_DIR / "data" / "topics.json"
+TOPICS: list[dict] = json.loads(_TOPICS_FILE.read_text(encoding="utf-8")) if _TOPICS_FILE.exists() else []
+LEGAL_DB_PATH = str(BASE_DIR / "data" / "legal.db")
 
 # ══════════════════════════════════════════════════════════════
 # CSS
@@ -262,6 +269,12 @@ if "current_conv_id" not in st.session_state:
 if "vectorstore" not in st.session_state:
     st.session_state.vectorstore = rag_engine.load_vectorstore(VECTOR_DB_PATH)
 
+if "engine_mode" not in st.session_state:
+    st.session_state.engine_mode = "Traditional RAG"
+
+if "selected_topic_id" not in st.session_state:
+    st.session_state.selected_topic_id = TOPICS[0]["id"] if TOPICS else "default"
+
 
 # ══════════════════════════════════════════════════════════════
 # PRE-LOAD DATA
@@ -273,9 +286,16 @@ conv_ids_set = {c["id"] for c in convs}
 if st.session_state.current_conv_id is not None and st.session_state.current_conv_id not in conv_ids_set:
     st.session_state.current_conv_id = convs[0]["id"] if convs else None
 
-conv_id      = st.session_state.current_conv_id
-vectorstore  = st.session_state.vectorstore
-has_docs     = bool(file_records) and vectorstore is not None
+conv_id          = st.session_state.current_conv_id
+vectorstore      = st.session_state.vectorstore
+engine_mode      = st.session_state.engine_mode
+selected_topic   = next((t for t in TOPICS if t["id"] == st.session_state.selected_topic_id), TOPICS[0] if TOPICS else {})
+selected_topic_id = selected_topic.get("id", "default")
+
+if engine_mode == "Legal DB":
+    has_docs = legal_db_engine.has_documents(LEGAL_DB_PATH, selected_topic_id)
+else:
+    has_docs = bool(file_records) and vectorstore is not None
 
 
 # ══════════════════════════════════════════════════════════════
@@ -297,6 +317,23 @@ with st.sidebar:
 
     if st.button("✨ Cuộc hội thoại mới", type="primary", use_container_width=True):
         st.session_state.current_conv_id = None
+        st.rerun()
+
+    # ── Engine toggle ─────────────────────────────────────────
+    st.markdown("<div style='height:6px'></div>", unsafe_allow_html=True)
+    _modes = ["Traditional RAG", "Legal DB"]
+    _cur   = st.session_state.engine_mode if st.session_state.engine_mode in _modes else "Traditional RAG"
+    selected_engine = st.radio(
+        "Chế độ RAG",
+        _modes,
+        index=_modes.index(_cur),
+        help=(
+            "Traditional RAG: nhanh, tài liệu tổng quát (PDF/TXT/DOCX).\n"
+            "Legal DB: tra cứu điều khoản pháp luật HWP/PDF (0 LLM khi ingest)."
+        ),
+    )
+    if selected_engine != st.session_state.engine_mode:
+        st.session_state.engine_mode = selected_engine
         st.rerun()
 
     # ── Conversation list ─────────────────────────────────────
@@ -325,50 +362,89 @@ with st.sidebar:
 
     st.divider()
 
-    # ── Upload ────────────────────────────────────────────────
-    st.subheader("📁 Thêm tài liệu")
-    uploaded_files = st.file_uploader(
-        "Chọn file PDF / TXT / DOCX",
-        type=["pdf", "txt", "docx"],
-        accept_multiple_files=True,
-        label_visibility="collapsed",
-    )
+    # ── Legal DB: Topic picker ────────────────────────────────
+    if engine_mode == "Legal DB" and TOPICS:
+        st.subheader("📚 Chủ đề pháp luật")
+        available = [t for t in TOPICS if t.get("source_files")]
+        unavailable = [t for t in TOPICS if not t.get("source_files")]
 
-    if st.button("🚀 Upload & Embed", type="primary", use_container_width=True):
-        if not uploaded_files:
-            st.warning("Hãy chọn ít nhất 1 file.")
+        topic_options = {t["id"]: t["name"] for t in available}
+        if unavailable:
+            topic_options["__divider__"] = "─── Chưa cấu hình ───"
+            for t in unavailable:
+                topic_options[t["id"]] = f"  {t['name']}"
+
+        def _topic_label(tid):
+            return topic_options.get(tid, tid)
+
+        valid_ids = [t["id"] for t in TOPICS]
+        cur_idx   = valid_ids.index(selected_topic_id) if selected_topic_id in valid_ids else 0
+
+        chosen_id = st.radio(
+            "Chọn chủ đề",
+            options=valid_ids,
+            format_func=_topic_label,
+            index=cur_idx,
+            label_visibility="collapsed",
+        )
+        if chosen_id != st.session_state.selected_topic_id:
+            st.session_state.selected_topic_id = chosen_id
+            st.rerun()
+
+        chosen_topic = next((t for t in TOPICS if t["id"] == chosen_id), {})
+        if chosen_topic.get("description"):
+            st.caption(chosen_topic["description"])
+
+        n_arts = len(legal_db_engine.list_articles(LEGAL_DB_PATH, chosen_id))
+        if n_arts:
+            st.caption(f"📋 {n_arts:,} điều khoản đã lập chỉ mục")
         else:
-            progress = st.progress(0, text="Đang xử lý tài liệu...")
-            total  = len(uploaded_files)
-            errors: list[str] = []
+            st.warning("Chủ đề này chưa có dữ liệu.\nChạy: `python scripts/import_topic.py --topic " + chosen_id + " --file <file>`")
 
-            for idx, uf in enumerate(uploaded_files, start=1):
-                save_path = STORAGE_PATH / uf.name
-                try:
-                    with open(save_path, "wb") as f:
-                        f.write(uf.getbuffer())
-                    progress.progress(
-                        int(idx / total * 40),
-                        text=f"Đã lưu {uf.name}, đang embed...",
-                    )
-                    source_id = database.add_file(SQLITE_DB_PATH, uf.name, str(save_path))
-                    chunk_count = rag_engine.ingest_file(str(save_path), source_id, VECTOR_DB_PATH)
-                    progress.progress(
-                        int(idx / total * 100),
-                        text=f"✅ {uf.name} — {chunk_count} chunks",
-                    )
-                except Exception as e:
-                    errors.append(f"{uf.name}: {e}")
+        st.divider()
 
-            progress.empty()
-            # Reload vectorstore to pick up new documents
-            st.session_state.vectorstore = rag_engine.load_vectorstore(VECTOR_DB_PATH)
-
-            if errors:
-                st.error("Lỗi:\n" + "\n".join(errors))
+    # ── Upload (chỉ hiện với Traditional RAG và LightRAG) ────
+    if engine_mode != "Legal DB":
+        st.subheader("📁 Thêm tài liệu")
+        uploaded_files = st.file_uploader(
+            "Chọn file PDF / TXT / DOCX / HWP",
+            type=["pdf", "txt", "docx", "hwp"],
+            accept_multiple_files=True,
+            label_visibility="collapsed",
+        )
+        if st.button("🚀 Upload & Embed", type="primary", use_container_width=True):
+            if not uploaded_files:
+                st.warning("Hãy chọn ít nhất 1 file.")
             else:
-                st.success(f"Đã embed {total} file thành công!")
-                st.rerun()
+                progress = st.progress(0, text="Đang xử lý tài liệu...")
+                total  = len(uploaded_files)
+                errors: list[str] = []
+
+                for idx, uf in enumerate(uploaded_files, start=1):
+                    save_path = STORAGE_PATH / uf.name
+                    try:
+                        with open(save_path, "wb") as f:
+                            f.write(uf.getbuffer())
+                        progress.progress(
+                            int(idx / total * 40),
+                            text=f"Đã lưu {uf.name}, đang embed...",
+                        )
+                        source_id   = database.add_file(SQLITE_DB_PATH, uf.name, str(save_path))
+                        chunk_count = rag_engine.ingest_file(str(save_path), source_id, VECTOR_DB_PATH)
+                        progress.progress(
+                            int(idx / total * 100),
+                            text=f"✅ {uf.name} — {chunk_count} chunks",
+                        )
+                    except Exception as e:
+                        errors.append(f"{uf.name}: {e}")
+
+                progress.empty()
+                st.session_state.vectorstore = rag_engine.load_vectorstore(VECTOR_DB_PATH)
+                if errors:
+                    st.error("Lỗi:\n" + "\n".join(errors))
+                else:
+                    st.success(f"Đã embed {total} file thành công!")
+                    st.rerun()
 
     st.divider()
 
@@ -391,15 +467,49 @@ with st.sidebar:
             with col_d:
                 if st.button("🗑", key=f"del_{rec['id']}", help=f"Xóa {rec['filename']}"):
                     with st.spinner("Đang xóa tài liệu..."):
-                        ok, msg = rag_engine.delete_file_complete(
-                            rec["id"], SQLITE_DB_PATH, vectorstore
-                        )
+                        if engine_mode == "Legal DB":
+                            legal_db_engine.delete_file(rec["filename"], LEGAL_DB_PATH)
+                            database.remove_file(SQLITE_DB_PATH, rec["id"])
+                            ok, msg = True, rec["filename"]
+                        else:
+                            ok, msg = rag_engine.delete_file_complete(
+                                rec["id"], SQLITE_DB_PATH, vectorstore
+                            )
                     if ok:
-                        st.session_state.vectorstore = rag_engine.load_vectorstore(VECTOR_DB_PATH)
+                        if engine_mode == "Traditional RAG":
+                            st.session_state.vectorstore = rag_engine.load_vectorstore(VECTOR_DB_PATH)
                         st.success(f"Đã xóa: {msg}")
                         st.rerun()
                     else:
                         st.error(msg)
+
+    # ── Legal DB: Tạo tóm tắt (Hybrid) ───────────────────────
+    if engine_mode == "Legal DB" and legal_db_engine.has_documents(LEGAL_DB_PATH, selected_topic_id):
+        unsummarized = legal_db_engine.count_unsummarized(LEGAL_DB_PATH, selected_topic_id)
+        if unsummarized > 0:
+            st.markdown("---")
+            st.caption(f"📝 **{unsummarized}** điều khoản chưa có tóm tắt")
+            if st.button("⚡ Tạo tóm tắt (Hybrid)", use_container_width=True,
+                         help="Pre-compute 1-câu summary cho mỗi điều khoản. Chạy 1 lần, tiết kiệm token khi query."):
+                prog  = st.progress(0, text="Đang tạo tóm tắt...")
+                status = st.empty()
+
+                def _cb(done, total):
+                    pct = int(done / total * 100)
+                    prog.progress(pct, text=f"Đang tóm tắt {done}/{total} điều khoản...")
+
+                try:
+                    done, calls = legal_db_engine.summarize_articles_batch(
+                        LEGAL_DB_PATH, topic_id=selected_topic_id,
+                        batch_size=15, progress_callback=_cb,
+                    )
+                    prog.empty()
+                    status.success(f"✅ Tóm tắt xong {done} điều khoản ({calls} lần gọi LLM)")
+                except Exception as e:
+                    prog.empty()
+                    status.error(f"Lỗi: {e}")
+        else:
+            st.caption("✅ Tất cả điều khoản đã có tóm tắt (Hybrid sẵn sàng)")
 
 
 # ══════════════════════════════════════════════════════════════
@@ -515,14 +625,25 @@ if user_input:
 
         # Generate and render assistant response inline
         with st.chat_message("assistant"):
-            with st.spinner("Đang tìm kiếm và phân tích tài liệu..."):
-                ans, cits = rag_engine.answer_query(
-                    user_input=user_input,
-                    vectorstore=vectorstore,
-                    llm=rag_engine.get_llm(),
-                    reranker=rag_engine.get_reranker(),
-                    conversation_history=messages,
-                )
+            _spinner_map = {
+                "Legal DB":        "Đang tra cứu điều khoản...",
+                "Traditional RAG": "Đang tìm kiếm và phân tích tài liệu...",
+            }
+            with st.spinner(_spinner_map.get(engine_mode, "Đang xử lý...")):
+                if engine_mode == "Legal DB":
+                    ans, cits = legal_db_engine.answer_query(
+                        question=user_input,
+                        db_path=LEGAL_DB_PATH,
+                        topic_id=selected_topic_id,
+                    )
+                else:
+                    ans, cits = rag_engine.answer_query(
+                        user_input=user_input,
+                        vectorstore=vectorstore,
+                        llm=rag_engine.get_llm(),
+                        reranker=rag_engine.get_reranker(),
+                        conversation_history=messages,
+                    )
 
                 vids: list = []
                 try:

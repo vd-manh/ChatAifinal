@@ -1,0 +1,87 @@
+﻿dataset,id,type,question,expected_articles,ldb_retrieved,ldb_hit_rate,ldb_retrieval_ms,ldb_qtype,rag_retrieved,rag_hit_rate,rag_retrieval_ms,winner
+ground_truth_korean_family.json,k001,simple,제807조에서 규정하는 혼인 가능 최소 연령은?,807,807,1.0,1.9,simple,"807,808,866,889,826",1.0,6499.4,tie
+ground_truth_korean_family.json,k002,simple,제809조에서 금지하는 근친혼의 범위는 몇 촌까지인가?,809,"815,809,820,817",1.0,2.6,simple,"924,809,846,909",1.0,381.2,tie
+ground_truth_korean_family.json,k003,simple,제810조는 무엇을 금지하는가?,810,810,1.0,1.3,simple,"924,927,878",0.0,285.6,legal_db
+ground_truth_korean_family.json,k004,simple,제815조에서 혼인이 무효가 되는 사유는 무엇인가?,815,815,1.0,1.7,simple,"815,810,809,840,845",1.0,1102.4,tie
+ground_truth_korean_family.json,k005,simple,제834조에서 협의상 이혼이 가능한 경우는?,834,834,1.0,1.9,complex,"834,840,836,817,837",1.0,1079.5,tie
+ground_truth_korean_family.json,k006,simple,제836조에 따른 협의상 이혼의 성립 요건은?,836,836,1.0,1.2,simple,"823,836,840,837,835",1.0,985.7,tie
+ground_truth_korean_family.json,k007,simple,제839조에서 규정하는 재산분할청구권이란 무엇인가?,839,839,1.0,1.5,simple,"839,927,909,924",1.0,1564.9,tie
+ground_truth_korean_family.json,k008,simple,제840조에서 규정하는 재판상 이혼 사유는 몇 가지인가?,840,840,1.0,1.0,simple,"840,836,838,823,837",1.0,1072.6,tie
+ground_truth_korean_family.json,k009,simple,제912조에서 친권 행사의 기준은 무엇인가?,912,912,1.0,2.4,simple,"924,909,959",0.0,272.7,legal_db
+ground_truth_korean_family.json,k010,simple,제913조에서 친권자에게 부여하는 권리와 의무는?,913,913,1.0,1.4,complex,"913,837,927,924",1.0,364.5,tie
+ground_truth_korean_family.json,k011,simple,제974조에서 규정하는 부양 의무자의 범위는?,974,974,1.0,1.8,complex,,0.0,0,legal_db
+ground_truth_korean_family.json,k012,simple,제975조에서 부양 의무가 발생하는 조건은?,975,975,1.0,1.5,complex,"959,909,925",0.0,318.5,legal_db
+ground_truth_korean_family.json,k013,simple,제976조는 부양 의무자가 여러 명일 때 순위를 어떻게 정하는가?,976,976,1.0,1.3,complex,,0.0,0,legal_db
+ground_truth_korean_family.json,k014,simple,제816조에 따른 혼인 취소 사유는 무엇인가?,816,816,1.0,1.9,complex,"835,824,837,817",0.0,339.2,legal_db
+ground_truth_korean_family.json,k015,simple,제844조에서 남편의 친생자로 추정되는 경우는?,844,844,1.0,3.2,complex,"818,846,851,835,856",0.0,363.3,legal_db
+ground_truth_korean_family.json,k031,simple,제812조에서 혼인이 성립하기 위한 요건은?,812,812,1.0,1.1,simple,"812,874,908,809,813",1.0,546.4,tie
+ground_truth_korean_family.json,k032,simple,제826조에서 부부 간에 규정하는 의무는 무엇인가?,826,826,1.0,1.1,complex,"837,812,909,827,839",0.0,1650.0,legal_db
+ground_truth_korean_family.json,k033,simple,"제830조에서 부부의 특유재산이란 무엇이며, 귀속이 불명한 재산은 어떻게 처리하는가?",830,830,1.0,1.5,complex,,0.0,0,legal_db
+ground_truth_korean_family.json,k034,simple,제833조에서 부부의 공동생활비용은 누가 부담하는가?,833,833,1.0,1.7,simple,,0.0,0,legal_db
+ground_truth_korean_family.json,k035,simple,제846조에서 친생부인이란 무엇인가?,846,846,1.0,1.2,simple,"854,846,945,936,959",1.0,276.0,tie
+ground_truth_korean_family.json,k036,simple,제847조에서 친생부인의 소를 제기할 수 있는 기한은?,847,847,1.0,1.8,simple,,0.0,0,legal_db
+ground_truth_korean_family.json,k037,simple,제869조에서 13세 미만의 미성년자를 입양할 때 누가 승낙하는가?,869,869,1.0,1.2,simple,"869,870,889,873,866",1.0,834.9,tie
+ground_truth_korean_family.json,k038,simple,제924조에서 친권의 상실 또는 일시 정지를 선고할 수 있는 경우는?,924,924,1.0,1.2,complex,924,1.0,405.8,tie
+ground_truth_korean_family.json,k016,crossref,혼인 취소를 청구할 수 있는 사유와 청구권자는 누구인가?,"816,817","888,817,893,886,887,889",0.5,2.2,complex,"838,816,836,839",0.5,1112.6,tie
+ground_truth_korean_family.json,k017,crossref,재판상 이혼이 성립한 경우 손해배상은 어떻게 청구하는가?,"840,843","897,835,908,837,843",0.5,4.3,complex,"839,840,833,837",0.5,1387.5,tie
+ground_truth_korean_family.json,k018,crossref,협의상 이혼 시 재산분할 절차와 청구 기한은?,"834,836,839","835,836,837,843,909,839",0.667,3.8,simple,"839,836,826,837",0.667,1364.6,tie
+ground_truth_korean_family.json,k019,crossref,부양 의무자가 여러 명인 경우 부양 의무 이행 방법과 순위는?,"974,975,976","867,959,973,908",0.0,2.3,complex,"837,927,955,909",0.0,1878.3,tie
+ground_truth_korean_family.json,k020,crossref,"이혼 후 자녀 친권은 누가 행사하며, 어떤 기준으로 결정하는가?","837,909,912","835,908,836,837,843,909,839",0.667,2.0,simple,"908,836,909,840,839",0.333,2127.6,legal_db
+ground_truth_korean_family.json,k021,crossref,혼인 외 출생자의 인지와 그 효력은?,"855,860","855,844,817,808,837,856,807",0.5,2.2,simple,"855,908,874",0.5,943.4,tie
+ground_truth_korean_family.json,k022,crossref,성년후견인이 있는 배우자가 이혼할 때 절차는?,"834,835","835,836,837,843,927,874,839",0.5,2.3,simple,"826,834,840,817,908",0.5,1349.9,tie
+ground_truth_korean_family.json,k039,crossref,부부가 동거를 거부하는 경우 상대방은 어떤 권리를 행사할 수 있는가?,"826,840","867,808,927,871",0.0,16.1,complex,"826,840,808,908,839",1.0,1783.3,rag
+ground_truth_korean_family.json,k040,crossref,친생부인의 소는 누가 제기할 수 있으며 기간은 얼마인가?,"846,847","924,848,844,854,847,852",0.5,2.4,simple,"846,947,878,907,959",0.5,800.0,tie
+ground_truth_korean_family.json,k041,crossref,혼인신고를 하지 않은 경우 혼인의 효력이 발생하는가?,"812,815","809,820,817,844,808,815,807",0.5,2.0,complex,"810,826,815,840,824",0.5,1013.0,tie
+ground_truth_korean_family.json,k042,crossref,부부의 특유재산과 공동생활비용 부담은 어떻게 연관되는가?,"830,833","846,874,908,839",0.0,12.9,complex,"831,833,923,830,826",1.0,1006.7,rag
+ground_truth_korean_family.json,k043,crossref,친권 남용으로 자녀의 복리가 위협받는 경우 법원은 어떤 조치를 취할 수 있는가?,"924,925","946,948,908,927,924,909",0.5,2.9,complex,"924,922,908,925",1.0,1533.8,rag
+ground_truth_korean_family.json,k023,multihop,미성년자와 혼인한 경우 혼인의 효력과 취소 절차는 어떻게 되는가?,"807,816,817","810,817,844,808,837,807",0.667,4.7,complex,"826,840,824,902,808",0.0,1015.0,legal_db
+ground_truth_korean_family.json,k024,multihop,이혼 후 자녀 양육비를 지급하지 않는 경우 법적 조치는?,"837,909,913","835,836,837,843,909",0.667,2.1,complex,"908,906,870,843",0.0,1409.2,legal_db
+ground_truth_korean_family.json,k025,multihop,배우자 부정행위로 이혼을 청구하고 손해배상까지 받을 수 있는가?,"840,843","897,835,908,837,843,874",0.5,2.6,complex,"838,834,840,833,839",0.5,1058.4,tie
+ground_truth_korean_family.json,k026,multihop,직계혈족이 생활 능력이 없을 때 부양 의무는 누가 어떤 순서로 지는가?,"974,975,976","809,908,820,817,867,973,815",0.0,2.3,complex,"975,908,976,927,947",0.667,950.3,rag
+ground_truth_korean_family.json,k044,multihop,부부가 혼인 중 취득한 재산이 누구 것인지 불분명할 때 이혼 시 어떻게 분배하는가?,"830,833,839","835,855,817,856,807",0.0,2.6,complex,"830,839,840,833,829",1.0,1761.1,rag
+ground_truth_korean_family.json,k045,multihop,친권자가 자녀를 학대하는 경우 친권을 제한하거나 박탈할 수 있는 절차는?,"912,924,925","946,948,908,927,924,909",0.333,4.3,complex,"913,908,924",0.333,1429.8,tie
+ground_truth_korean_family.json,k046,multihop,"미성년 입양 시 동의 요건, 입양 성립 요건, 양자의 법적 지위는?","869,870,871","882,906,909",0.0,1.9,simple,"808,871,931,873,874",0.333,1011.4,rag
+ground_truth_korean_family.json,k027,semantic,한국에서 이혼할 때 재산을 어떻게 나누는가?,839,"835,836,837,843,839",1.0,1.6,complex,"830,834,839,833,817",1.0,966.2,tie
+ground_truth_korean_family.json,k028,semantic,자녀의 이익을 위해 친권자를 바꿀 수 있는가?,912,"946,948,908,928,927,924,925,909",0.0,3.8,simple,"913,837,906,908",0.0,1469.8,tie
+ground_truth_korean_family.json,k029,semantic,한국 법에서 결혼할 수 없는 친척 관계의 범위는?,809,,0.0,1.6,complex,"810,817,909,813,814",0.0,2080.2,tie
+ground_truth_korean_family.json,k030,semantic,부모가 이혼한 후 아이를 키울 권리는 어떻게 결정되는가?,"837,909,912","835,836,837,843,839",0.333,5.0,complex,"908,870,871,867,836",0.0,2047.6,legal_db
+ground_truth_korean_family.json,k047,semantic,남편이 바람을 피웠을 때 아내는 이혼을 요구할 수 있는가?,840,"835,836,837,843,909,839",0.0,2.0,simple,"834,840,836,845,837",1.0,1263.9,rag
+ground_truth_korean_family.json,k048,semantic,배우자가 오랫동안 연락을 끊고 집을 나간 경우 이혼 사유가 되는가?,840,"835,836,837,843,874",0.0,2.0,complex,"840,834,826,833,824",1.0,1292.1,rag
+ground_truth_korean_family.json,k049,semantic,부부가 별거 중일 때 생활비를 청구할 수 있는가?,"826,833","861,870,871,869,866,874,873",0.0,2.3,simple,"833,826,840,834,835",1.0,896.0,rag
+ground_truth_korean_family.json,k050,semantic,아이를 낳지 않았는데 남편이 친자가 아니라고 주장하면?,"844,846,847",,0.0,2.6,simple,"849,852,908,810",0.0,768.2,tie
+ground_truth_korean_family.json,k051,semantic,한국에서 아이를 입양하려면 어떤 조건이 필요한가?,869,,0.0,1.5,simple,"866,873,869,954,867",1.0,1729.1,rag
+ground_truth_korean_family.json,k052,semantic,이혼 후 배우자에게 위자료를 받을 수 있는가?,843,"835,836,888,837,843,874,839",1.0,2.4,simple,"826,836,817,833,834",0.0,1217.8,legal_db
+ground_truth_viet_family.json,v001,simple,Điều 8 quy định độ tuổi kết hôn tối thiểu là bao nhiêu?,8,"8,5",1.0,1.7,simple,"8,81,3,14",1.0,961.4,tie
+ground_truth_viet_family.json,v002,simple,Điều 55 quy định điều kiện để vợ chồng thuận tình ly hôn là gì?,55,55,1.0,1.3,simple,"55,56,53,54",1.0,799.3,tie
+ground_truth_viet_family.json,v003,simple,Điều 56 quy định khi nào tòa án chấp nhận ly hôn theo yêu cầu một bên?,56,"51,56",1.0,1.5,simple,"56,55,67,57,54",1.0,941.9,tie
+ground_truth_viet_family.json,v004,simple,Điều 33 quy định tài sản chung của vợ chồng bao gồm những gì?,33,33,1.0,2.6,simple,"41,33,29,45,28",1.0,997.4,tie
+ground_truth_viet_family.json,v005,simple,Điều 59 quy định nguyên tắc chia tài sản khi ly hôn như thế nào?,59,59,1.0,1.4,simple,"59,61,67,55,60",1.0,887.0,tie
+ground_truth_viet_family.json,v006,simple,Điều 81 quy định quyền nuôi con sau khi ly hôn thuộc về ai?,81,81,1.0,2.5,complex,"81,58,82,83",1.0,909.7,tie
+ground_truth_viet_family.json,v007,simple,Điều 82 quy định nghĩa vụ cấp dưỡng của cha/mẹ không trực tiếp nuôi con là gì?,82,82,1.0,1.3,complex,"82,83,111,110",1.0,997.9,tie
+ground_truth_viet_family.json,v008,simple,Điều 126 quy định điều kiện kết hôn có yếu tố nước ngoài như thế nào?,126,126,1.0,1.0,simple,"126,127,3,123,8",1.0,921.0,tie
+ground_truth_viet_family.json,v009,simple,Điều 51 quy định ai có quyền yêu cầu giải quyết ly hôn?,51,51,1.0,1.6,complex,"51,56,55,53",1.0,892.6,tie
+ground_truth_viet_family.json,v010,simple,Điều 17 quy định nguyên tắc bình đẳng giữa vợ và chồng như thế nào?,17,17,1.0,1.6,simple,"17,29,24,15,14",1.0,876.4,tie
+ground_truth_viet_family.json,v023,simple,"Điều 21 quy định nghĩa vụ của vợ chồng về danh dự, nhân phẩm của nhau là gì?",21,21,1.0,2.4,complex,"21,18,19,24,29",1.0,1169.5,tie
+ground_truth_viet_family.json,v024,simple,Điều 84 quy định khi nào có thể thay đổi người trực tiếp nuôi con sau ly hôn?,84,84,1.0,1.0,simple,"84,81,58,82",1.0,1064.9,tie
+ground_truth_viet_family.json,v025,simple,Điều 63 quy định quyền lưu cư của vợ hoặc chồng khi ly hôn như thế nào?,63,63,1.0,1.3,complex,"63,59,55,60,58",1.0,745.9,tie
+ground_truth_viet_family.json,v026,simple,"Điều 43 quy định tài sản riêng của vợ, chồng bao gồm những gì?",43,"43,40,33",1.0,2.1,simple,"43,41,45,64",1.0,1017.7,tie
+ground_truth_viet_family.json,v027,simple,Điều 123 quy định thẩm quyền giải quyết vụ việc hôn nhân có yếu tố nước ngoài th,123,123,1.0,1.3,complex,"123,124,126,125,122",1.0,981.8,tie
+ground_truth_viet_family.json,v011,crossref,Kết hôn trái pháp luật bị hủy thì hệ quả pháp lý là gì?,"8,10,11","11,13,12,16,10,9,14,15,8",1.0,3.4,complex,"12,56,11,67",0.333,1022.2,legal_db
+ground_truth_viet_family.json,v012,crossref,"Sau khi ly hôn, vợ chồng chia tài sản và giải quyết quyền nuôi con theo nguyên t","55,59,81","40,46,44,48,43,33",0.0,2.7,complex,"59,61,82,81",0.667,984.9,rag
+ground_truth_viet_family.json,v013,crossref,Người Hàn Quốc kết hôn với người Việt Nam phải tuân theo những quy định pháp luậ,"122,126","121,122,16,130,9,2,126,14,127,5,15,8",1.0,2.8,simple,"126,130,121,122,127",1.0,1050.2,tie
+ground_truth_viet_family.json,v014,crossref,Cha/mẹ không trực tiếp nuôi con sau ly hôn có quyền thăm con không và nghĩa vụ c,"82,83","58,81,83,84,82,78",1.0,4.3,complex,"82,83,81",1.0,948.1,tie
+ground_truth_viet_family.json,v015,crossref,Tài sản riêng của vợ hoặc chồng khác tài sản chung như thế nào?,"33,43,45","75,40,70,46,44,36,48,43,33",0.667,2.7,simple,"43,44,45,64",0.667,975.6,tie
+ground_truth_viet_family.json,v028,crossref,"Vợ chồng bị bạo lực gia đình, muốn ly hôn và thay đổi người nuôi con cần làm gì?","56,81,84","121,131,59,51,9,61,56,67,5,132",0.333,3.7,simple,"56,84,51,81",1.0,916.9,rag
+ground_truth_viet_family.json,v029,crossref,Pháp luật nào áp dụng và tòa án nào có thẩm quyền khi cặp vợ chồng Hàn-Việt ly h,"122,123","101,24,85,59,87,63,62,61,92,26,86,25",0.0,13.2,complex,"123,127,130,121,126",0.5,938.1,rag
+ground_truth_viet_family.json,v030,crossref,"Khi ly hôn, căn nhà chung và quyền lưu cư được giải quyết như thế nào?","59,63","16,51,63,14,56,127,15",0.5,12.5,complex,"63,55,24,60,52",0.5,872.4,tie
+ground_truth_viet_family.json,v016,multihop,"Vợ chồng Hàn-Việt ly hôn tại Việt Nam: luật nào áp dụng, tòa nào có thẩm quyền, ","122,123,59","40,46,44,48,43,33",0.0,2.3,complex,"123,127,130,126,121",0.333,980.7,rag
+ground_truth_viet_family.json,v017,multihop,"Người chồng Hàn Quốc bạo hành vợ Việt Nam, vợ muốn ly hôn đơn phương và giành qu","56,81,84","121,122,133,130,5,126,127,2",0.0,2.7,complex,"122,124,123,121,127",0.0,946.9,tie
+ground_truth_viet_family.json,v018,multihop,"Nam 19 tuổi muốn kết hôn với nữ 17 tuổi: có được không, nếu vi phạm thì ai có qu","8,10,11","45,7,44,10,100,50,110,2,37,8",0.667,2.2,complex,"10,86,69,81,59",0.333,1036.8,legal_db
+ground_truth_viet_family.json,v031,multihop,"Vợ chồng ly hôn: tài sản chung và tài sản riêng được phân chia như thế nào, nhà ","33,43,59,63","75,40,70,46,44,36,48,43,33",0.5,2.1,simple,"61,40,66,43",0.25,876.4,legal_db
+ground_truth_viet_family.json,v019,semantic,Vợ chồng ly hôn thì ai được nuôi con?,81,"58,81,51,83,55,82,88,78",1.0,4.9,simple,"83,81,82,84",1.0,832.7,tie
+ground_truth_viet_family.json,v020,semantic,Người nước ngoài lấy người Việt Nam có được phép không?,126,"121,122,90,97,130,128,89,123,5,126,125,127,98,2,99,88",1.0,2.3,simple,"126,127,121,124",1.0,843.5,tie
+ground_truth_viet_family.json,v021,semantic,Chồng không cho vợ tiếp xúc với gia đình thì có vi phạm luật không?,21,"45,7,44,10,100,50,110,2,37,8",0.0,2.0,complex,"55,14,67,26,115",0.0,911.3,tie
+ground_truth_viet_family.json,v022,semantic,"Khi ly hôn, ngôi nhà đang ở thuộc về ai?","59,61","31,16,8,9,55,63,14,115,5,15,13",0.0,2.4,simple,"63,31,61,81,51",0.5,904.1,rag
+ground_truth_viet_family.json,v032,semantic,Hai vợ chồng mua nhà trong thời kỳ hôn nhân nhưng chỉ đứng tên một người — khi l,"33,59","11,59,51,8,57,63,88,65,42,38,13",0.5,2.8,simple,"44,61,40,31,59",0.5,1011.3,tie
+ground_truth_viet_family.json,v033,semantic,"Bố mẹ ly hôn, con nhỏ muốn ở với ai thì được ở với người đó không?",81,"58,12,16,81,83,55,9,82,88",1.0,2.2,simple,"82,83,81,84",1.0,856.2,tie
+ground_truth_viet_family.json,v034,semantic,Vợ chồng người Hàn-Việt ly hôn thì con cái theo pháp luật nước nào?,"122,81","121,122,90,97,128,89,123,9,2,126,98,127,5,99,88",0.5,2.7,simple,"81,127,125,123,130",0.5,1019.8,tie

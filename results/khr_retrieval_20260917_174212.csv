@@ -1,0 +1,151 @@
+﻿id,type,topic_id,expected_keywords,ldb_khr,ldb_found,ldb_missed,ldb_ms,rag_khr,rag_found,rag_missed,rag_ms,winner
+k001,simple,korean_family_law,"18세,혼인적령",1.0,"18세,혼인적령",,8.49,1.0,"18세,혼인적령",,176451.6,tie
+k002,simple,korean_family_law,"8촌,혈족,6촌",1.0,"8촌,혈족,6촌",,4.29,0.333,혈족,"8촌,6촌",2032.0,ldb
+k003,simple,korean_family_law,"중혼,배우자",0.0,,"중혼,배우자",1.81,0.0,,"중혼,배우자",1845.1,tie
+k004,simple,korean_family_law,"무효,합의,근친",0.0,,"무효,합의,근친",2.72,0.0,,"무효,합의,근친",3580.5,tie
+k005,simple,korean_family_law,"협의,이혼",0.0,,"협의,이혼",2.08,0.5,이혼,협의,3211.3,rag
+k006,simple,korean_family_law,"가정법원,확인,신고",0.667,"가정법원,확인",신고,4.29,0.0,,"가정법원,확인,신고",3402.6,ldb
+k007,simple,korean_family_law,"재산분할,협의",0.5,재산분할,협의,2.54,0.5,재산분할,협의,4631.3,tie
+k008,simple,korean_family_law,"부정행위,악의,이혼원인",0.0,,"부정행위,악의,이혼원인",4.67,0.0,,"부정행위,악의,이혼원인",4257.2,tie
+k009,simple,korean_family_law,"자의 복리,친권자",1.0,"자의 복리,친권자",,2.8,0.5,친권자,자의 복리,1333.6,ldb
+k010,simple,korean_family_law,"보호,교양,권리의무",0.0,,"보호,교양,권리의무",2.23,0.0,,"보호,교양,권리의무",1004.8,tie
+k011,simple,korean_family_law,"직계혈족,배우자,친족",0.0,,"직계혈족,배우자,친족",3.04,0.0,,"직계혈족,배우자,친족",731.6,tie
+k012,simple,korean_family_law,"자력,생활유지",0.0,,"자력,생활유지",1.81,0.0,,"자력,생활유지",1500.9,tie
+k013,simple,korean_family_law,"부양순위,법원",0.0,,"부양순위,법원",2.3,0.0,,"부양순위,법원",1175.8,tie
+k014,simple,korean_family_law,"혼인취소,근친,동의",0.0,,"혼인취소,근친,동의",1.78,0.0,,"혼인취소,근친,동의",1987.6,tie
+k015,simple,korean_family_law,"친생자,추정,혼인 중",1.0,"친생자,추정,혼인 중",,2.31,0.0,,"친생자,추정,혼인 중",1976.5,ldb
+k031,simple,korean_family_law,"신고,효력,가족관계",0.333,가족관계,"신고,효력",2.25,0.333,가족관계,"신고,효력",2577.4,tie
+k032,simple,korean_family_law,"동거,부양,협조",0.0,,"동거,부양,협조",2.04,0.0,,"동거,부양,협조",3900.2,tie
+k033,simple,korean_family_law,"특유재산,공유,귀속불명",0.0,,"특유재산,공유,귀속불명",2.73,0.0,,"특유재산,공유,귀속불명",2313.0,tie
+k034,simple,korean_family_law,"생활비용,공동부담",0.0,,"생활비용,공동부담",3.26,0.0,,"생활비용,공동부담",1878.1,tie
+k035,simple,korean_family_law,"친생부인,부부",0.5,부부,친생부인,3.6,1.0,"친생부인,부부",,1700.9,rag
+k036,simple,korean_family_law,"2년,친생부인의 소,제기",1.0,"2년,친생부인의 소,제기",,4.14,0.0,,"2년,친생부인의 소,제기",2662.3,ldb
+k037,simple,korean_family_law,"법정대리인,입양,13세 미만",1.0,"법정대리인,입양,13세 미만",,3.37,1.0,"법정대리인,입양,13세 미만",,3787.0,tie
+k038,simple,korean_family_law,"친권남용,복리,상실,일시정지",0.5,"복리,상실","친권남용,일시정지",2.36,0.25,상실,"친권남용,복리,일시정지",1669.8,ldb
+k016,crossref,korean_family_law,"취소사유,청구권자",0.5,청구권자,취소사유,4.64,0.0,,"취소사유,청구권자",2983.1,ldb
+k017,crossref,korean_family_law,"이혼원인,손해배상,준용",0.667,"손해배상,준용",이혼원인,9.43,0.333,준용,"이혼원인,손해배상",4258.6,ldb
+k018,crossref,korean_family_law,"협의이혼,재산분할,청구",0.667,"재산분할,청구",협의이혼,5.26,0.667,"재산분할,청구",협의이혼,4014.7,tie
+k019,crossref,korean_family_law,"부양의무,순위,자력",0.333,부양의무,"순위,자력",7.7,0.0,,"부양의무,순위,자력",5128.6,ldb
+k020,crossref,korean_family_law,"친권,자의 복리,이혼",1.0,"친권,자의 복리,이혼",,8.48,1.0,"친권,자의 복리,이혼",,7114.8,tie
+k021,crossref,korean_family_law,"인지,혼인외,출생자",0.333,인지,"혼인외,출생자",6.25,0.333,출생자,"인지,혼인외",3225.4,tie
+k022,crossref,korean_family_law,"성년후견,협의이혼",0.5,성년후견,협의이혼,15.75,0.0,,"성년후견,협의이혼",4260.6,ldb
+k039,crossref,korean_family_law,"동거의무,악의의 유기,이혼",0.0,,"동거의무,악의의 유기,이혼",6.07,0.0,,"동거의무,악의의 유기,이혼",5784.8,tie
+k040,crossref,korean_family_law,"친생부인,부 또는 처,2년",0.667,"친생부인,2년",부 또는 처,16.11,0.0,,"친생부인,부 또는 처,2년",3998.2,ldb
+k041,crossref,korean_family_law,"혼인신고,효력,무효",0.333,무효,"혼인신고,효력",7.04,0.0,,"혼인신고,효력,무효",3725.6,ldb
+k042,crossref,korean_family_law,"특유재산,생활비용,공동부담",0.0,,"특유재산,생활비용,공동부담",16.13,0.0,,"특유재산,생활비용,공동부담",5789.8,tie
+k043,crossref,korean_family_law,"친권상실,일시정지,재산관리권",0.667,"친권상실,재산관리권",일시정지,5.43,0.333,재산관리권,"친권상실,일시정지",4275.5,ldb
+k023,multihop,korean_family_law,"혼인적령,취소,청구권자",1.0,"혼인적령,취소,청구권자",,15.76,0.333,취소,"혼인적령,청구권자",2855.0,ldb
+k024,multihop,korean_family_law,"양육비,친권,보호교양",0.667,"양육비,친권",보호교양,3.23,0.333,친권,"양육비,보호교양",3434.1,ldb
+k025,multihop,korean_family_law,"부정행위,재판상이혼,손해배상",0.333,손해배상,"부정행위,재판상이혼",7.1,0.0,,"부정행위,재판상이혼,손해배상",3604.1,ldb
+k026,multihop,korean_family_law,"직계혈족,부양,순위",0.667,"직계혈족,부양",순위,3.61,0.0,,"직계혈족,부양,순위",3612.3,ldb
+k044,multihop,korean_family_law,"귀속불명,공유추정,재산분할",0.0,,"귀속불명,공유추정,재산분할",3.54,0.0,,"귀속불명,공유추정,재산분할",5443.4,tie
+k045,multihop,korean_family_law,"자의 복리,친권남용,상실,재산관리권",0.75,"자의 복리,상실,재산관리권",친권남용,3.9,0.5,"자의 복리,상실","친권남용,재산관리권",3787.2,ldb
+k046,multihop,korean_family_law,"입양,동의,효력,법정혈족",0.5,"입양,효력","동의,법정혈족",3.98,0.5,"입양,동의","효력,법정혈족",3289.8,tie
+k027,semantic,korean_family_law,재산분할,1.0,재산분할,,4.39,0.0,,재산분할,3781.7,ldb
+k028,semantic,korean_family_law,"자의 복리,친권자 변경",0.5,자의 복리,친권자 변경,6.1,0.5,자의 복리,친권자 변경,5143.8,tie
+k029,semantic,korean_family_law,"근친혼,혈족",0.0,,"근친혼,혈족",3.16,0.0,,"근친혼,혈족",7138.8,tie
+k030,semantic,korean_family_law,"친권,양육,복리",0.667,"양육,복리",친권,3.87,1.0,"친권,양육,복리",,5638.3,rag
+k047,semantic,korean_family_law,"부정행위,재판상이혼",0.0,,"부정행위,재판상이혼",6.75,0.0,,"부정행위,재판상이혼",4197.6,tie
+k048,semantic,korean_family_law,"악의의 유기,이혼원인",0.0,,"악의의 유기,이혼원인",11.04,0.0,,"악의의 유기,이혼원인",5396.8,tie
+k049,semantic,korean_family_law,"동거의무,생활비용,부양",0.0,,"동거의무,생활비용,부양",7.47,0.0,,"동거의무,생활비용,부양",6261.6,tie
+k050,semantic,korean_family_law,"친생자 추정,친생부인,소",0.0,,"친생자 추정,친생부인,소",4.9,0.667,"친생부인,소",친생자 추정,3761.5,rag
+k051,semantic,korean_family_law,"입양,동의,법정대리인",0.0,,"입양,동의,법정대리인",7.29,1.0,"입양,동의,법정대리인",,9039.1,rag
+k052,semantic,korean_family_law,"위자료,손해배상,이혼",0.667,"손해배상,이혼",위자료,12.86,0.0,,"위자료,손해배상,이혼",6042.5,ldb
+k053,crossref,korean_family_law,"취소,사유,소급,효력",0.25,취소,"사유,소급,효력",5.46,0.25,취소,"사유,소급,효력",4813.9,tie
+k054,crossref,korean_family_law,"사기,강박,취소,청구,3개월",0.6,"취소,청구,3개월","사기,강박",6.74,0.2,청구,"사기,강박,취소,3개월",6807.8,ldb
+k055,crossref,korean_family_law,"동거,의무,가사,대리권,연대",0.4,"의무,대리권","동거,가사,연대",6.34,0.0,,"동거,의무,가사,대리권,연대",7488.9,ldb
+k056,crossref,korean_family_law,"재산,약정,특유재산,변경,혼인",0.2,혼인,"재산,약정,특유재산,변경",5.12,0.2,혼인,"재산,약정,특유재산,변경",5787.3,tie
+k057,crossref,korean_family_law,"인지,출생,소급,효력,신고",0.2,인지,"출생,소급,효력,신고",3.93,0.2,출생,"인지,소급,효력,신고",4645.3,tie
+k058,crossref,korean_family_law,"인지,취소,이의,2년,기간",0.4,"인지,취소","이의,2년,기간",19.06,0.4,"취소,기간","인지,이의,2년",6365.9,tie
+k059,multihop,korean_family_law,"입양,미성년,동의,허가,금지",0.8,"입양,미성년,동의,허가",금지,4.89,0.8,"입양,미성년,동의,허가",금지,7732.8,tie
+k060,multihop,korean_family_law,"가사,대리권,재산,약정,특유재산",0.4,"대리권,재산","가사,약정,특유재산",8.03,0.0,,"가사,대리권,재산,약정,특유재산",7556.2,ldb
+k061,multihop,korean_family_law,"인지,혼인외출생자,피성년후견인,소급",0.5,"인지,피성년후견인","혼인외출생자,소급",8.37,0.5,"인지,피성년후견인","혼인외출생자,소급",3650.1,tie
+k062,multihop,korean_family_law,"재산분할,2년,손해배상,위자료",0.5,"재산분할,손해배상","2년,위자료",11.92,0.5,"재산분할,손해배상","2년,위자료",5766.9,tie
+k063,multihop,korean_family_law,"친권,상실,제한,법원,청구",1.0,"친권,상실,제한,법원,청구",,7.75,1.0,"친권,상실,제한,법원,청구",,3820.9,tie
+k064,simple,korean_family_law,"동거,부양,협조,정조",0.0,,"동거,부양,협조,정조",4.7,0.0,,"동거,부양,협조,정조",5176.6,tie
+k065,simple,korean_family_law,"인지,출생,자,혼인외",0.25,인지,"출생,자,혼인외",3.29,0.5,"인지,자","출생,혼인외",4088.7,rag
+k066,simple,korean_family_law,"입양,동의,부모,미성년",1.0,"입양,동의,부모,미성년",,5.91,1.0,"입양,동의,부모,미성년",,4194.7,tie
+k067,semantic,korean_family_law,"사기,취소,사유,3개월",0.5,"취소,3개월","사기,사유",3.98,0.0,,"사기,취소,사유,3개월",6986.9,ldb
+k068,semantic,korean_family_law,"인지청구,소,자녀,법원",1.0,"인지청구,소,자녀,법원",,8.7,0.5,"자녀,법원","인지청구,소",4340.8,ldb
+k069,semantic,korean_family_law,"재산분할,손해배상,위자료,이혼",0.75,"재산분할,손해배상,이혼",위자료,7.82,0.5,"손해배상,이혼","재산분할,위자료",3727.4,ldb
+k070,simple,korean_family_law,"부모,동의,미성년후견인",1.0,"부모,동의,미성년후견인",,3.78,1.0,"부모,동의,미성년후견인",,3378.9,tie
+k071,simple,korean_family_law,"당사자,배우자,직계혈족,검사",1.0,"당사자,배우자,직계혈족,검사",,6.12,0.0,,"당사자,배우자,직계혈족,검사",3063.9,ldb
+k072,simple,korean_family_law,"특유재산,각자,관리,사용,수익",0.0,,"특유재산,각자,관리,사용,수익",5.53,0.0,,"특유재산,각자,관리,사용,수익",3364.4,tie
+k073,simple,korean_family_law,"연대책임,가사,제3자",0.0,,"연대책임,가사,제3자",2.98,0.0,,"연대책임,가사,제3자",4331.1,tie
+k074,simple,korean_family_law,"사기,강박,가정법원,취소",0.0,,"사기,강박,가정법원,취소",2.64,0.25,취소,"사기,강박,가정법원",2242.4,rag
+k075,simple,korean_family_law,"사전동의,사후용서,6월,2년,소멸",0.0,,"사전동의,사후용서,6월,2년,소멸",2.84,0.0,,"사전동의,사후용서,6월,2년,소멸",3109.2,tie
+k076,simple,korean_family_law,"성년후견인,성년후견감독인,동의,친생부인",1.0,"성년후견인,성년후견감독인,동의,친생부인",,4.71,0.0,,"성년후견인,성년후견감독인,동의,친생부인",2131.0,ldb
+k077,simple,korean_family_law,"친생자,승인,소멸,친생부인",1.0,"친생자,승인,소멸,친생부인",,2.6,1.0,"친생자,승인,소멸,친생부인",,1591.6,tie
+k078,simple,korean_family_law,"혼인외,생부,생모,인지",0.5,"생부,인지","혼인외,생모",2.74,0.25,생부,"혼인외,생모,인지",1884.5,ldb
+k079,crossref,korean_family_law,"부모,동의,미성년자,취소",1.0,"부모,동의,미성년자,취소",,10.81,1.0,"부모,동의,미성년자,취소",,4978.9,tie
+k080,crossref,korean_family_law,"연대책임,명시,제3자,면책",0.0,,"연대책임,명시,제3자,면책",7.09,0.0,,"연대책임,명시,제3자,면책",2830.8,tie
+k081,crossref,korean_family_law,"자사망,직계비속,검사,친생부인",0.75,"직계비속,검사,친생부인",자사망,9.47,0.75,"직계비속,검사,친생부인",자사망,2042.4,tie
+k082,crossref,korean_family_law,"유언,유언집행자,친생부인,의사표시",0.25,유언,"유언집행자,친생부인,의사표시",19.46,0.25,친생부인,"유언,유언집행자,의사표시",2377.4,tie
+k083,crossref,korean_family_law,"출생전,사망,친생부인",0.667,"사망,친생부인",출생전,3.44,0.667,"사망,친생부인",출생전,2801.5,tie
+k084,multihop,korean_family_law,"미성년후견인,동의,19세,취소,임신",1.0,"미성년후견인,동의,19세,취소,임신",,7.22,0.4,"미성년후견인,동의","19세,취소,임신",4163.7,ldb
+k085,multihop,korean_family_law,"사기,취소,소멸,6월,가정법원",0.4,"취소,소멸","사기,6월,가정법원",6.16,0.2,가정법원,"사기,취소,소멸,6월",4201.2,ldb
+k086,semantic,korean_family_law,"연대책임,가사,일상",0.0,,"연대책임,가사,일상",11.33,0.0,,"연대책임,가사,일상",5353.4,tie
+k087,semantic,korean_family_law,"혼인외,혼인중,출생자,혼인",0.25,혼인,"혼인외,혼인중,출생자",11.29,0.25,혼인,"혼인외,혼인중,출생자",8024.8,tie
+v001,simple,viet_family_law,"20 tuổi,18 tuổi,nam,nữ",1.0,"20 tuổi,18 tuổi,nam,nữ",,16.24,1.0,"20 tuổi,18 tuổi,nam,nữ",,4687.3,tie
+v002,simple,viet_family_law,"tự nguyện,thoả thuận,con",0.667,"tự nguyện,con",thoả thuận,13.87,0.667,"tự nguyện,con",thoả thuận,4720.0,tie
+v003,simple,viet_family_law,"bạo lực,mâu thuẫn,hôn nhân tan vỡ",0.333,bạo lực,"mâu thuẫn,hôn nhân tan vỡ",7.15,0.333,bạo lực,"mâu thuẫn,hôn nhân tan vỡ",4482.9,tie
+v004,simple,viet_family_law,"tài sản chung,thu nhập,hợp pháp",0.333,tài sản chung,"thu nhập,hợp pháp",14.93,1.0,"tài sản chung,thu nhập,hợp pháp",,5373.9,rag
+v005,simple,viet_family_law,"thoả thuận,tài sản chung,chia đôi",0.667,"tài sản chung,chia đôi",thoả thuận,13.69,0.333,tài sản chung,"thoả thuận,chia đôi",2920.0,ldb
+v006,simple,viet_family_law,"trực tiếp nuôi con,thỏa thuận,tòa án",1.0,"trực tiếp nuôi con,thỏa thuận,tòa án",,2.53,1.0,"trực tiếp nuôi con,thỏa thuận,tòa án",,3686.8,tie
+v007,simple,viet_family_law,"cấp dưỡng,nuôi dưỡng,chăm sóc",1.0,"cấp dưỡng,nuôi dưỡng,chăm sóc",,6.04,1.0,"cấp dưỡng,nuôi dưỡng,chăm sóc",,3351.2,tie
+v008,simple,viet_family_law,"người nước ngoài,đăng ký,pháp luật",0.667,"người nước ngoài,pháp luật",đăng ký,2.23,1.0,"người nước ngoài,đăng ký,pháp luật",,3967.8,rag
+v009,simple,viet_family_law,"vợ,chồng,quyền yêu cầu",1.0,"vợ,chồng,quyền yêu cầu",,2.71,1.0,"vợ,chồng,quyền yêu cầu",,4442.9,tie
+v010,simple,viet_family_law,"bình đẳng,quyền,nghĩa vụ",1.0,"bình đẳng,quyền,nghĩa vụ",,12.85,1.0,"bình đẳng,quyền,nghĩa vụ",,4472.3,tie
+v023,simple,viet_family_law,"danh dự,nhân phẩm,tôn trọng",1.0,"danh dự,nhân phẩm,tôn trọng",,4.61,1.0,"danh dự,nhân phẩm,tôn trọng",,4412.0,tie
+v024,simple,viet_family_law,"thay đổi,nuôi con,tòa án",1.0,"thay đổi,nuôi con,tòa án",,4.45,1.0,"thay đổi,nuôi con,tòa án",,2837.7,tie
+v025,simple,viet_family_law,"nhà ở,lưu cư,sở hữu riêng",1.0,"nhà ở,lưu cư,sở hữu riêng",,2.64,1.0,"nhà ở,lưu cư,sở hữu riêng",,3023.5,tie
+v026,simple,viet_family_law,"tài sản riêng,trước hôn nhân,thừa kế",0.667,"tài sản riêng,thừa kế",trước hôn nhân,4.86,0.667,"tài sản riêng,thừa kế",trước hôn nhân,4148.7,tie
+v027,simple,viet_family_law,"thẩm quyền,tòa án,nước ngoài",1.0,"thẩm quyền,tòa án,nước ngoài",,11.27,1.0,"thẩm quyền,tòa án,nước ngoài",,3603.9,tie
+v011,crossref,viet_family_law,"hủy kết hôn,điều kiện,hệ quả",0.667,"hủy kết hôn,điều kiện",hệ quả,7.78,0.667,"hủy kết hôn,điều kiện",hệ quả,4512.8,tie
+v012,crossref,viet_family_law,"tài sản,nuôi con,ly hôn",0.333,tài sản,"nuôi con,ly hôn",18.61,1.0,"tài sản,nuôi con,ly hôn",,3741.8,rag
+v013,crossref,viet_family_law,"người nước ngoài,pháp luật áp dụng,đăng ký",0.667,"người nước ngoài,đăng ký",pháp luật áp dụng,17.15,0.667,"người nước ngoài,đăng ký",pháp luật áp dụng,3166.0,tie
+v014,crossref,viet_family_law,"thăm con,cấp dưỡng,không nuôi trực tiếp",0.333,cấp dưỡng,"thăm con,không nuôi trực tiếp",21.07,0.333,cấp dưỡng,"thăm con,không nuôi trực tiếp",3967.0,tie
+v015,crossref,viet_family_law,"tài sản chung,tài sản riêng,phân biệt",0.667,"tài sản chung,tài sản riêng",phân biệt,5.4,0.667,"tài sản chung,tài sản riêng",phân biệt,3698.3,tie
+v028,crossref,viet_family_law,"bạo lực,ly hôn một bên,nuôi con,thay đổi",0.5,"bạo lực,nuôi con","ly hôn một bên,thay đổi",12.99,0.75,"bạo lực,nuôi con,thay đổi",ly hôn một bên,3993.7,rag
+v029,crossref,viet_family_law,"pháp luật áp dụng,thẩm quyền,yếu tố nước ngoài",0.333,thẩm quyền,"pháp luật áp dụng,yếu tố nước ngoài",25.69,0.667,"thẩm quyền,yếu tố nước ngoài",pháp luật áp dụng,4892.1,rag
+v030,crossref,viet_family_law,"chia tài sản,nhà ở,lưu cư",0.667,"nhà ở,lưu cư",chia tài sản,17.57,1.0,"chia tài sản,nhà ở,lưu cư",,4286.2,rag
+v016,multihop,viet_family_law,"pháp luật áp dụng,thẩm quyền,chia tài sản",0.333,chia tài sản,"pháp luật áp dụng,thẩm quyền",6.55,0.333,thẩm quyền,"pháp luật áp dụng,chia tài sản",3911.4,tie
+v017,multihop,viet_family_law,"bạo lực,ly hôn một bên,nuôi con,thay đổi",0.0,,"bạo lực,ly hôn một bên,nuôi con,thay đổi",9.72,0.25,nuôi con,"bạo lực,ly hôn một bên,thay đổi",4618.8,rag
+v018,multihop,viet_family_law,"tuổi kết hôn,vi phạm,hủy,xử lý",0.75,"vi phạm,hủy,xử lý",tuổi kết hôn,16.54,0.5,"vi phạm,hủy","tuổi kết hôn,xử lý",4525.1,ldb
+v031,multihop,viet_family_law,"tài sản chung,tài sản riêng,chia tài sản,nhà ở",0.75,"tài sản chung,tài sản riêng,chia tài sản",nhà ở,2.69,0.75,"tài sản chung,tài sản riêng,chia tài sản",nhà ở,5507.4,tie
+v019,semantic,viet_family_law,"nuôi con,thoả thuận,tòa án",0.667,"nuôi con,tòa án",thoả thuận,14.6,0.667,"nuôi con,tòa án",thoả thuận,4586.8,tie
+v020,semantic,viet_family_law,"kết hôn,người nước ngoài,điều kiện",1.0,"kết hôn,người nước ngoài,điều kiện",,8.36,1.0,"kết hôn,người nước ngoài,điều kiện",,5072.0,tie
+v021,semantic,viet_family_law,"danh dự,nhân phẩm,tôn trọng",0.0,,"danh dự,nhân phẩm,tôn trọng",8.87,0.0,,"danh dự,nhân phẩm,tôn trọng",5282.3,tie
+v022,semantic,viet_family_law,"nhà ở,chia tài sản,ly hôn",1.0,"nhà ở,chia tài sản,ly hôn",,13.85,1.0,"nhà ở,chia tài sản,ly hôn",,3249.4,tie
+v032,semantic,viet_family_law,"tài sản chung,chia tài sản,đứng tên",0.667,"tài sản chung,chia tài sản",đứng tên,8.82,0.667,"tài sản chung,chia tài sản",đứng tên,3719.6,tie
+v033,semantic,viet_family_law,"nuôi con,nguyện vọng con,tòa án",0.667,"nuôi con,tòa án",nguyện vọng con,12.21,0.667,"nuôi con,tòa án",nguyện vọng con,4100.1,tie
+v034,semantic,viet_family_law,"yếu tố nước ngoài,pháp luật áp dụng,nuôi con",0.667,"yếu tố nước ngoài,nuôi con",pháp luật áp dụng,9.18,0.667,"yếu tố nước ngoài,nuôi con",pháp luật áp dụng,4998.4,tie
+v035,crossref,viet_family_law,"nuôi con,cấp dưỡng,thăm nom,quyền",1.0,"nuôi con,cấp dưỡng,thăm nom,quyền",,8.16,1.0,"nuôi con,cấp dưỡng,thăm nom,quyền",,5265.8,tie
+v036,crossref,viet_family_law,"chung sống,không đăng ký,tài sản,con",0.25,tài sản,"chung sống,không đăng ký,con",8.25,1.0,"chung sống,không đăng ký,tài sản,con",,5391.0,rag
+v037,crossref,viet_family_law,"đơn phương,ly hôn,bạo lực,vi phạm nghiêm trọng",0.75,"ly hôn,bạo lực,vi phạm nghiêm trọng",đơn phương,25.27,0.75,"ly hôn,bạo lực,vi phạm nghiêm trọng",đơn phương,5053.7,tie
+v038,crossref,viet_family_law,"mang thai hộ,thỏa thuận,nhân đạo,quyền,nghĩa vụ",1.0,"mang thai hộ,thỏa thuận,nhân đạo,quyền,nghĩa vụ",,16.22,1.0,"mang thai hộ,thỏa thuận,nhân đạo,quyền,nghĩa vụ",,3867.4,tie
+v039,crossref,viet_family_law,"xác định cha,mẹ,con,yêu cầu,tòa án",1.0,"xác định cha,mẹ,con,yêu cầu,tòa án",,14.2,1.0,"xác định cha,mẹ,con,yêu cầu,tòa án",,4390.7,tie
+v040,multihop,viet_family_law,"tài sản chung,chế độ,nguyên tắc,chia tài sản",1.0,"tài sản chung,chế độ,nguyên tắc,chia tài sản",,8.15,1.0,"tài sản chung,chế độ,nguyên tắc,chia tài sản",,4534.9,tie
+v041,multihop,viet_family_law,"nhà ở,tài sản chung,chia,ly hôn",0.5,"tài sản chung,chia","nhà ở,ly hôn",4.65,1.0,"nhà ở,tài sản chung,chia,ly hôn",,4171.0,rag
+v042,multihop,viet_family_law,"sinh sản,kỹ thuật,xác định cha,tranh chấp",1.0,"sinh sản,kỹ thuật,xác định cha,tranh chấp",,8.16,1.0,"sinh sản,kỹ thuật,xác định cha,tranh chấp",,4887.3,tie
+v043,multihop,viet_family_law,"nuôi con,thăm nom,cấp dưỡng,thay đổi",1.0,"nuôi con,thăm nom,cấp dưỡng,thay đổi",,10.77,1.0,"nuôi con,thăm nom,cấp dưỡng,thay đổi",,5108.1,tie
+v044,multihop,viet_family_law,"nước ngoài,pháp luật áp dụng,thẩm quyền,ly hôn",0.75,"nước ngoài,thẩm quyền,ly hôn",pháp luật áp dụng,13.3,0.75,"nước ngoài,thẩm quyền,ly hôn",pháp luật áp dụng,6202.2,tie
+v045,simple,viet_family_law,"tình cảm,vợ chồng,chung thủy,yêu thương",0.5,"vợ chồng,chung thủy","tình cảm,yêu thương",5.03,0.5,"vợ chồng,chung thủy","tình cảm,yêu thương",4549.2,tie
+v046,simple,viet_family_law,"bình đẳng,quyền,nghĩa vụ,vợ chồng",0.75,"bình đẳng,quyền,nghĩa vụ",vợ chồng,3.26,1.0,"bình đẳng,quyền,nghĩa vụ,vợ chồng",,4625.9,rag
+v047,simple,viet_family_law,"cư trú,nơi ở,vợ chồng,thỏa thuận",0.75,"cư trú,vợ chồng,thỏa thuận",nơi ở,3.79,0.75,"cư trú,vợ chồng,thỏa thuận",nơi ở,4841.0,tie
+v048,simple,viet_family_law,"mang thai hộ,điều kiện,vô sinh,nhân đạo",0.75,"mang thai hộ,điều kiện,nhân đạo",vô sinh,4.61,0.75,"mang thai hộ,điều kiện,nhân đạo",vô sinh,4926.8,tie
+v049,semantic,viet_family_law,"tài sản chung,định đoạt,đồng thuận,vợ chồng",0.75,"tài sản chung,định đoạt,vợ chồng",đồng thuận,12.68,0.5,"tài sản chung,vợ chồng","định đoạt,đồng thuận",6074.4,ldb
+v050,semantic,viet_family_law,"chung sống,không đăng ký,tài sản,chia",1.0,"chung sống,không đăng ký,tài sản,chia",,7.2,0.5,"tài sản,chia","chung sống,không đăng ký",7686.1,ldb
+v051,semantic,viet_family_law,"xác định cha,yêu cầu,tòa án,tranh chấp",1.0,"xác định cha,yêu cầu,tòa án,tranh chấp",,20.15,1.0,"xác định cha,yêu cầu,tòa án,tranh chấp",,6931.3,tie
+v052,simple,viet_family_law,"đăng ký,cơ quan nhà nước,pháp lý",1.0,"đăng ký,cơ quan nhà nước,pháp lý",,10.01,1.0,"đăng ký,cơ quan nhà nước,pháp lý",,5264.9,tie
+v053,simple,viet_family_law,"chấm dứt,quan hệ vợ chồng,tài sản",0.667,"chấm dứt,tài sản",quan hệ vợ chồng,5.14,1.0,"chấm dứt,quan hệ vợ chồng,tài sản",,4486.6,rag
+v054,simple,viet_family_law,"tôn trọng,tín ngưỡng,tôn giáo",1.0,"tôn trọng,tín ngưỡng,tôn giáo",,3.08,1.0,"tôn trọng,tín ngưỡng,tôn giáo",,4759.1,tie
+v055,simple,viet_family_law,"bất động sản,văn bản,đăng ký quyền sở hữu,thu nhập",1.0,"bất động sản,văn bản,đăng ký quyền sở hữu,thu nhập",,2.94,1.0,"bất động sản,văn bản,đăng ký quyền sở hữu,thu nhập",,4903.9,tie
+v056,simple,viet_family_law,"nghĩa vụ,giao dịch,nhu cầu thiết yếu,bồi thường",1.0,"nghĩa vụ,giao dịch,nhu cầu thiết yếu,bồi thường",,2.15,1.0,"nghĩa vụ,giao dịch,nhu cầu thiết yếu,bồi thường",,4342.2,tie
+v057,simple,viet_family_law,"thỏa thuận,văn bản,Tòa án,chia",1.0,"thỏa thuận,văn bản,Tòa án,chia",,5.31,1.0,"thỏa thuận,văn bản,Tòa án,chia",,4996.4,tie
+v058,crossref,viet_family_law,"hủy,tài sản,Điều 16",0.333,tài sản,"hủy,Điều 16",17.65,1.0,"hủy,tài sản,Điều 16",,5547.4,rag
+v059,crossref,viet_family_law,"kinh doanh,đại diện,trực tiếp tham gia",1.0,"kinh doanh,đại diện,trực tiếp tham gia",,3.32,1.0,"kinh doanh,đại diện,trực tiếp tham gia",,5863.9,tie
+v060,crossref,viet_family_law,"giấy chứng nhận,ghi tên,đại diện,Điều 24",1.0,"giấy chứng nhận,ghi tên,đại diện,Điều 24",,6.08,1.0,"giấy chứng nhận,ghi tên,đại diện,Điều 24",,6015.5,tie
+v061,crossref,viet_family_law,"tài sản chung,kinh doanh,văn bản,thỏa thuận",1.0,"tài sản chung,kinh doanh,văn bản,thỏa thuận",,3.61,1.0,"tài sản chung,kinh doanh,văn bản,thỏa thuận",,3396.6,tie
+v062,multihop,viet_family_law,"thỏa thuận,hiệu lực,tài sản riêng,văn bản",0.75,"thỏa thuận,tài sản riêng,văn bản",hiệu lực,3.71,1.0,"thỏa thuận,hiệu lực,tài sản riêng,văn bản",,4544.5,rag
+v063,semantic,viet_family_law,"liên đới,nghĩa vụ,giao dịch,nhu cầu thiết yếu",0.25,nghĩa vụ,"liên đới,giao dịch,nhu cầu thiết yếu",5.9,0.75,"nghĩa vụ,giao dịch,nhu cầu thiết yếu",liên đới,4072.7,rag

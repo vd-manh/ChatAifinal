@@ -82,8 +82,48 @@ def ingest_file(file_path: str, source_id: str, db_path: str) -> int:
     elif ext == ".docx":
         from langchain_community.document_loaders import Docx2txtLoader
         docs = Docx2txtLoader(str(path)).load()
+    elif ext == ".hwp":
+        text = _extract_hwp(str(path))
+        from langchain.schema import Document
+        docs = [Document(page_content=text, metadata={"source": file_path})]
     else:
         raise ValueError(f"Định dạng không được hỗ trợ: {ext}")
+
+
+def _extract_hwp(file_path: str) -> str:
+    import sys, subprocess, re as _re, shutil
+    from pathlib import Path as _Path
+    # Method 1: hwp5txt CLI (pyhwp package)
+    hwp5txt_cmd = shutil.which("hwp5txt") or shutil.which("hwp5txt.exe")
+    if not hwp5txt_cmd:
+        scripts_dir = _Path(sys.executable).parent / "Scripts"
+        for name in ("hwp5txt.exe", "hwp5txt"):
+            if (scripts_dir / name).exists():
+                hwp5txt_cmd = str(scripts_dir / name)
+                break
+    if hwp5txt_cmd:
+        try:
+            result = subprocess.run(
+                [hwp5txt_cmd, file_path],
+                capture_output=True, text=True, encoding="utf-8", timeout=60,
+            )
+            if result.returncode == 0 and result.stdout.strip():
+                return result.stdout
+        except Exception:
+            pass
+    try:
+        import olefile
+        with olefile.OleFileIO(file_path) as ole:
+            if ole.exists("BodyText/Section0"):
+                raw  = ole.openstream("BodyText/Section0").read()
+                text = raw.decode("utf-16-le", errors="ignore")
+                return _re.sub(r'[\x00-\x08\x0b\x0c\x0e-\x1f]', ' ', text)
+    except Exception:
+        pass
+    raise ValueError(
+        "Không đọc được file HWP. Cài: pip install pyhwp olefile\n"
+        "Hoặc lưu lại dạng .txt từ 한컴오피스/LibreOffice"
+    )
 
     splitter = RecursiveCharacterTextSplitter(
         chunk_size=CHUNK_SIZE,

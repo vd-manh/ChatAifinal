@@ -1,0 +1,50 @@
+﻿id,type,topic_id,question,ldb_answer,rag_answer,reference,ldb_ms,rag_ms,ldb_bs_p,ldb_bs_r,ldb_bs_f1,rag_bs_p,rag_bs_r,rag_bs_f1,winner_bs
+k004,simple,korean_family_law,제815조에서 혼인이 무효가 되는 사유는 무엇인가?,"ERROR: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.6-flash for the latest features and improvements. We recommend you to use the Interactions API.', 'status': 'NOT_FOUND'}}",ERROR: name '_vs_cache' is not defined,"제815조(婚姻의無效)
+婚姻은다음 각 호의 어느 하나의境遇에는無效로한다. <개정 2005.3.31>
+  1.當事者間에婚姻의合意가없는때
+  2. 혼인이",197.3,0.0,0.5296,0.5351,0.5323,0.5889,0.5333,0.5597,rag
+k015,simple,korean_family_law,제844조에서 남편의 친생자로 추정되는 경우는?,"ERROR: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.6-flash for the latest features and improvements. We recommend you to use the Interactions API.', 'status': 'NOT_FOUND'}}",ERROR: name '_vs_cache' is not defined,"제844조(남편의 친생자의 추정)
+① 아내가 혼인 중에 임신한 자녀는 남편의 자녀로 추정한다.
+  ② 혼인이 성립한 날부터 200일 후에 출생한 자녀는 혼인 중에 임신한 것으로 추정한다.
+  ③ 혼인관계가 종료된 날부터 300일 이내에 출생한 자녀는 혼인 중에 임신한 것으로 추정한다.
+[전문개정 2017.10.31]
+[2017.10.31 법률 제14965호에 의하여 2015.4.30 헌법재판소에서 헌법불합치 결정된 이 조를 개정함.]",110.5,0.0,0.5502,0.5418,0.5459,0.5752,0.4961,0.5327,ldb
+k023,multihop,korean_family_law,미성년자와 혼인한 경우 혼인의 효력과 취소 절차는 어떻게 되는가?,"ERROR: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.6-flash for the latest features and improvements. We recommend you to use the Interactions API.', 'status': 'NOT_FOUND'}}",ERROR: name '_vs_cache' is not defined,"제807조(혼인적령)
+18세가 된 사람은 혼인할 수 있다. <개정 2022.12.27>
+[전문개정 2007.12.21]
+
+제816조(婚姻取消의事由)
+婚姻은다음 각 호의 어느 하나의境遇에는法院에그取消를請求할수있다. <개정 1990.1.13, 2005.3.31>
+  1. 婚姻이
+
+제817조(나이위반 혼인 등의 취소청구권자)
+婚姻이",105.8,0.0,0.5304,0.5345,0.5325,0.5947,0.5347,0.5631,rag
+k040,crossref,korean_family_law,친생부인의 소는 누가 제기할 수 있으며 기간은 얼마인가?,"ERROR: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.6-flash for the latest features and improvements. We recommend you to use the Interactions API.', 'status': 'NOT_FOUND'}}",ERROR: name '_vs_cache' is not defined,"제846조(子의親生否認)
+부부의 일방은
+
+제847조(친생부인의 소)
+①친생부인(親生否認)의 소(訴)는 부(夫) 또는 처(妻)가 다른 일방 또는 자(子)를 상대로 하여 그 사유가 있음을 안 날부터 2년내에 이를 제기하여야 한다.
+  ②제1항의 경우에 상대방이 될 자가 모두 사망한 때에는 그 사망을 안 날부터 2년내에 검사를 상대로 하여 친생부인의 소를 제기할 수 있다.
+[전문개정 2005.3.31]",122.8,0.0,0.5475,0.533,0.5402,0.5684,0.5089,0.537,ldb
+k082,crossref,korean_family_law,유언으로 친생부인 의사를 표시한 경우 소를 제기하는 자는 누구인가?,"ERROR: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.6-flash for the latest features and improvements. We recommend you to use the Interactions API.', 'status': 'NOT_FOUND'}}",ERROR: name '_vs_cache' is not defined,"제850조(遺言에依한親生否認)
+부(夫) 또는 처(妻)가遺言으로否認의意思를表示한때에는遺言執行者는친생부인의 소를提起하여야한다. <개정 2005.3.31>",120.2,0.0,0.5425,0.5491,0.5458,0.5891,0.548,0.5678,rag
+v007,simple,viet_family_law,Điều 82 quy định nghĩa vụ cấp dưỡng của cha/mẹ không trực tiếp nuôi con là gì?,"ERROR: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.6-flash for the latest features and improvements. We recommend you to use the Interactions API.', 'status': 'NOT_FOUND'}}",ERROR: name '_vs_cache' is not defined,"Điều 82. Nghĩa vụ, quyền của cha, mẹ không trực tiếp nuôi con sau khi ly hôn
+1. Cha, mẹ không trực tiếp nuôi con có nghĩa vụ tôn trọng quyền của con được sống chung với người trực tiếp nuôi.
+
+2. Cha, mẹ không trực tiếp nuôi con có nghĩa vụ cấp dưỡng cho con.
+
+3. Sau khi ly hôn, người không trực tiếp",103.4,0.0,0.5368,0.5474,0.5421,0.588,0.5348,0.5601,rag
+v009,simple,viet_family_law,Điều 51 quy định ai có quyền yêu cầu giải quyết ly hôn?,"ERROR: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.6-flash for the latest features and improvements. We recommend you to use the Interactions API.', 'status': 'NOT_FOUND'}}",ERROR: name '_vs_cache' is not defined,"Điều 51. Quyền yêu cầu giải quyết ly hôn
+1. Vợ, chồng hoặc cả hai người có quyền yêu cầu Tòa án giải quyết ly hôn.
+
+2. Cha, mẹ, người thân thích khác có quyền yêu cầu Tòa án giải quyết ly hôn khi một bên vợ, chồng do bị bệnh tâm thần hoặc mắc bệnh khác mà không thể nhận thức, làm chủ được hành vi củ",94.6,0.0,0.547,0.5573,0.5521,0.5903,0.5334,0.5604,rag
+v027,simple,viet_family_law,Điều 123 quy định thẩm quyền giải quyết vụ việc hôn nhân có yếu tố nước ngoài thuộc về cơ quan nào?,"ERROR: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.6-flash for the latest features and improvements. We recommend you to use the Interactions API.', 'status': 'NOT_FOUND'}}",ERROR: name '_vs_cache' is not defined,"Điều 123. Thẩm quyền giải quyết các vụ việc hôn nhân và gia đình có yếu tố nước ngoài
+1. Thẩm quyền đăng ký hộ tịch liên quan đến các quan hệ hôn nhân và gia đình có yếu tố nước ngoài được thực hiện theo quy định của pháp luật về hộ tịch. 2. Thẩm quyền giải quyết các vụ việc hôn nhân và gia đình có ",101.0,0.0,0.5483,0.556,0.5521,0.6105,0.5301,0.5675,rag
+v044,multihop,viet_family_law,"Trường hợp ly hôn có yếu tố nước ngoài giữa người Hàn Quốc và người Việt Nam, pháp luật nước nào được áp dụng và tòa án Việt Nam có thẩm quyền không?","ERROR: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.6-flash for the latest features and improvements. We recommend you to use the Interactions API.', 'status': 'NOT_FOUND'}}",ERROR: name '_vs_cache' is not defined,"Điều 122. Áp dụng pháp luật đối với quan hệ hôn nhân và gia đình có yếu tố nước ngoài
+1. Các quy định của pháp luật về hôn nhân và gia đình của nước Cộng hòa xã hội chủ nghĩa Việt Nam được áp dụng đối với quan hệ hôn nhân và gia đình có yếu tố nước ngoài, trừ trường hợp Luật này có quy định khác.
+
+T",95.7,0.0,0.5591,0.5482,0.5536,0.5715,0.4833,0.5237,ldb
+v048,simple,viet_family_law,Điều 96 quy định những điều kiện nào để được mang thai hộ vì mục đích nhân đạo?,"ERROR: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.6-flash for the latest features and improvements. We recommend you to use the Interactions API.', 'status': 'NOT_FOUND'}}",ERROR: name '_vs_cache' is not defined,"Điều 96. Thỏa thuận về mang thai hộ vì mục đích nhân đạo
+1. Thỏa thuận về mang thai hộ vì mục đích nhân đạo giữa vợ chồng nhờ mang thai hộ (sau đây gọi là bên nhờ mang thai hộ) và vợ chồng người mang thai hộ (sau đây gọi là bên mang thai hộ) phải có các nội dung cơ bản sau đây:
+
+a) Thông tin đầy đủ ",97.9,0.0,0.5674,0.5545,0.5609,0.5936,0.5084,0.5477,ldb

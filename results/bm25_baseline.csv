@@ -1,0 +1,151 @@
+id,dataset,type,question,expected_articles,bm25_retrieved,bm25_hit_rate,bm25_ms
+k001,korean_family_law,simple,제807조에서 규정하는 혼인 가능 최소 연령은?,807,817|844|808|808|844,0.0,10.195
+k002,korean_family_law,simple,제809조에서 금지하는 근친혼의 범위는 몇 촌까지인가?,809,,0.0,0.43
+k003,korean_family_law,simple,제810조는 무엇을 금지하는가?,810,,0.0,0.237
+k004,korean_family_law,simple,제815조에서 혼인이 무효가 되는 사유는 무엇인가?,815,815|873|844,1.0,0.511
+k005,korean_family_law,simple,제834조에서 협의상 이혼이 가능한 경우는?,834,835|823|902|824|898,0.0,0.351
+k006,korean_family_law,simple,제836조에 따른 협의상 이혼의 성립 요건은?,836,835|823|878|902|824,0.0,0.407
+k007,korean_family_law,simple,제839조에서 규정하는 재산분할청구권이란 무엇인가?,839,,0.0,0.312
+k008,korean_family_law,simple,제840조에서 규정하는 재판상 이혼 사유는 몇 가지인가?,840,835|843|905|908|837,0.0,0.472
+k009,korean_family_law,simple,제912조에서 친권 행사의 기준은 무엇인가?,912,925|946|924|924|924,0.0,0.421
+k010,korean_family_law,simple,제913조에서 친권자에게 부여하는 권리와 의무는?,913,925|914,0.0,0.345
+k011,korean_family_law,simple,제974조에서 규정하는 부양 의무자의 범위는?,974,,0.0,0.332
+k012,korean_family_law,simple,제975조에서 부양 의무가 발생하는 조건은?,975,914,0.0,0.325
+k013,korean_family_law,simple,제976조는 부양 의무자가 여러 명일 때 순위를 어떻게 정하는가?,976,809|947|949|908|930,0.0,0.543
+k014,korean_family_law,simple,제816조에 따른 혼인 취소 사유는 무엇인가?,816,817|888|886|887|908,0.0,0.397
+k015,korean_family_law,simple,제844조에서 남편의 친생자로 추정되는 경우는?,844,844,1.0,0.422
+k031,korean_family_law,simple,제812조에서 혼인이 성립하기 위한 요건은?,812,839|815|959|839|844,0.0,0.355
+k032,korean_family_law,simple,제826조에서 부부 간에 규정하는 의무는 무엇인가?,826,925,0.0,0.386
+k033,korean_family_law,simple,"제830조에서 부부의 특유재산이란 무엇이며, 귀속이 불명한 재산은 어떻게 처리하는가?",830,846|908|839|874|908,0.0,0.617
+k034,korean_family_law,simple,제833조에서 부부의 공동생활비용은 누가 부담하는가?,833,846|908|839|874|908,0.0,0.334
+k035,korean_family_law,simple,제846조에서 친생부인이란 무엇인가?,846,,0.0,0.226
+k036,korean_family_law,simple,제847조에서 친생부인의 소를 제기할 수 있는 기한은?,847,848|847|847|852|854,1.0,0.485
+k037,korean_family_law,simple,제869조에서 13세 미만의 미성년자를 입양할 때 누가 승낙하는가?,869,809|906|877|869|948,1.0,0.492
+k038,korean_family_law,simple,제924조에서 친권의 상실 또는 일시 정지를 선고할 수 있는 경우는?,924,924|927|923|924|925,1.0,0.704
+k016,korean_family_law,crossref,혼인 취소를 청구할 수 있는 사유와 청구권자는 누구인가?,816|817,870|866|871|873|874,0.0,0.561
+k017,korean_family_law,crossref,재판상 이혼이 성립한 경우 손해배상은 어떻게 청구하는가?,840|843,843|905|908|837|837,0.5,0.455
+k018,korean_family_law,crossref,협의상 이혼 시 재산분할 절차와 청구 기한은?,834|836|839,835|855|823|854|902,0.0,0.487
+k019,korean_family_law,crossref,부양 의무자가 여러 명인 경우 부양 의무 이행 방법과 순위는?,974|975|976,949|947|955|930|877,0.0,0.69
+k020,korean_family_law,crossref,"이혼 후 자녀 친권은 누가 행사하며, 어떤 기준으로 결정하는가?",837|909|912,835|893|808|891|925,0.0,0.604
+k021,korean_family_law,crossref,혼인 외 출생자의 인지와 그 효력은?,855|860,817|808|908|844|844,0.0,0.393
+k022,korean_family_law,crossref,성년후견인이 있는 배우자가 이혼할 때 절차는?,834|835,874|809|908|949|867,0.0,0.394
+k039,korean_family_law,crossref,부부가 동거를 거부하는 경우 상대방은 어떤 권리를 행사할 수 있는가?,826|840,927|867|871|808|927,0.0,0.589
+k040,korean_family_law,crossref,친생부인의 소는 누가 제기할 수 있으며 기간은 얼마인가?,846|847,848|847|847|854|852,0.5,0.502
+k041,korean_family_law,crossref,혼인신고를 하지 않은 경우 혼인의 효력이 발생하는가?,812|815,809|837|878|941|810,0.0,0.628
+k042,korean_family_law,crossref,부부의 특유재산과 공동생활비용 부담은 어떻게 연관되는가?,830|833,846|908|839|874|908,0.0,0.521
+k043,korean_family_law,crossref,친권 남용으로 자녀의 복리가 위협받는 경우 법원은 어떤 조치를 취할 수 있는가?,924|925,924|924|867|924|925,1.0,0.772
+k023,korean_family_law,multihop,미성년자와 혼인한 경우 혼인의 효력과 취소 절차는 어떻게 되는가?,807|816|817,888|886|887|908|809,0.0,0.582
+k024,korean_family_law,multihop,이혼 후 자녀 양육비를 지급하지 않는 경우 법적 조치는?,837|909|913,835|893|808|891|954,0.0,0.624
+k025,korean_family_law,multihop,배우자 부정행위로 이혼을 청구하고 손해배상까지 받을 수 있는가?,840|843,836|818|870|869|938,0.0,0.493
+k026,korean_family_law,multihop,직계혈족이 생활 능력이 없을 때 부양 의무는 누가 어떤 순서로 지는가?,974|975|976,809|925|808|959|908,0.0,0.639
+k044,korean_family_law,multihop,부부가 혼인 중 취득한 재산이 누구 것인지 불분명할 때 이혼 시 어떻게 분배하는가?,830|833|839,809|835|817|830|946,0.3333,0.714
+k045,korean_family_law,multihop,친권자가 자녀를 학대하는 경우 친권을 제한하거나 박탈할 수 있는 절차는?,912|924|925,927|867|924|928|924,0.3333,0.83
+k046,korean_family_law,multihop,"미성년 입양 시 동의 요건, 입양 성립 요건, 양자의 법적 지위는?",869|870|871,882|888|886|887|823,0.0,0.614
+k027,korean_family_law,semantic,한국에서 이혼할 때 재산을 어떻게 나누는가?,839,809|908|925|947|941,0.0,0.421
+k028,korean_family_law,semantic,자녀의 이익을 위해 친권자를 바꿀 수 있는가?,912,909|925|924|922|925,0.0,0.443
+k029,korean_family_law,semantic,한국 법에서 결혼할 수 없는 친척 관계의 범위는?,809,870|869|925|922|869,0.0,0.536
+k030,korean_family_law,semantic,부모가 이혼한 후 아이를 키울 권리는 어떻게 결정되는가?,837|909|912,893|808|891|867|867,0.0,0.476
+k047,korean_family_law,semantic,남편이 바람을 피웠을 때 아내는 이혼을 요구할 수 있는가?,840,809|953|908|836|959,0.0,0.591
+k048,korean_family_law,semantic,배우자가 오랫동안 연락을 끊고 집을 나간 경우 이혼 사유가 되는가?,840,835|874|874|870|869,0.0,0.582
+k049,korean_family_law,semantic,부부가 별거 중일 때 생활비를 청구할 수 있는가?,826|833,809|908|869|870|870,0.0,0.491
+k050,korean_family_law,semantic,아이를 낳지 않았는데 남편이 친자가 아니라고 주장하면?,844|846|847,,0.0,0.407
+k051,korean_family_law,semantic,한국에서 아이를 입양하려면 어떤 조건이 필요한가?,869,,0.0,0.355
+k052,korean_family_law,semantic,이혼 후 배우자에게 위자료를 받을 수 있는가?,843,835|893|808|891|870,0.0,0.522
+k053,korean_family_law,crossref,"혼인 취소의 사유는 무엇이며, 취소된 혼인의 효력은 어떻게 처리되는가?",816|824,837|908|893|823|817,0.0,0.575
+k054,korean_family_law,crossref,사기 또는 강박으로 인하여 혼인한 경우 취소를 청구할 수 있는 기간과 그 취소 후 재산 처리 방법은?,823|824,904|874|808|861|870,0.0,1.07
+k055,korean_family_law,crossref,"부부는 어떠한 동거 의무를 지며, 일상 가사에 관한 법률행위에서 대리권의 범위는 어떻게 정해지는가?",826|827,945|909|954|859|836,0.0,0.927
+k056,korean_family_law,crossref,"부부 재산 약정은 언제 할 수 있으며, 혼인 중 그 내용을 변경할 수 있는가?",829|830,925|808|922|866|940,0.0,0.808
+k057,korean_family_law,crossref,"혼인 외 출생자가 인지를 받으면 그 효력은 언제부터 발생하며, 인지는 어떠한 방식으로 행해지는가?",855|860,817|808|908|844|844,0.0,0.727
+k058,korean_family_law,crossref,인지를 취소하거나 인지에 이의를 제기할 수 있는 기간과 요건은 무엇인가?,861|862,848|847|940|869|874,0.0,0.606
+k059,korean_family_law,multihop,"미성년자를 입양하기 위해서는 어떠한 요건이 필요하며, 동의를 받아야 하는 자는 누구이고, 입양이 금지되는 경우는?",869|870|877,808|951|950|870|867,0.3333,0.863
+k060,korean_family_law,multihop,부부간의 일상 가사 대리권 및 재산 약정과 특유재산의 관리·수익에 관한 권리는 어떻게 연결되는가?,826|827|829,959|959|955|959|945,0.0,1.024
+k061,korean_family_law,multihop,"혼인 외 출생자가 혼인 중 출생자와 동일한 지위를 얻으려면 어떤 절차를 거쳐야 하며, 피성년후견인은 인지할 수 있는가?",855|856|860,808|817|844|856|808,0.3333,0.965
+k062,korean_family_law,multihop,"이혼 후 재산분할을 청구할 수 있는 기한은 얼마이며, 이혼으로 인한 손해배상과의 관계는 어떠한가?",839|843,869|835|904|870|870,0.0,0.818
+k063,korean_family_law,multihop,친권자가 자녀의 복리를 위협할 경우 법원이 친권을 제한하거나 상실시킬 수 있는 절차는 무엇인가?,909|924,924|924|927|867|925,0.5,0.744
+k064,korean_family_law,simple,민법 제826조에서 규정하는 부부간의 의무는 무엇인가?,826,925,0.0,0.378
+k065,korean_family_law,simple,혼인 외의 출생자가 법률상의 자녀 지위를 얻는 방법인 인지에 대해 제855조는 어떻게 규정하는가?,855,817|882|844|925|808,0.0,0.74
+k066,korean_family_law,simple,제870조에 따르면 미성년자 입양 시 동의를 받아야 하는 자는 누구인가?,870,808|882|870|951|950,1.0,0.761
+k067,korean_family_law,semantic,결혼하기 전에 상대방의 건강 상태나 재산 상태를 속이고 결혼했다면 나중에 혼인을 취소할 수 있나요?,816|823,951|955|808|851|949,0.0,0.783
+k068,korean_family_law,semantic,아이 아버지가 자기 아이라는 것을 인정하지 않을 때 법원에 인지를 청구하는 소송을 제기할 수 있나요?,863,856|809|848|908|847,0.0,0.942
+k069,korean_family_law,semantic,이혼한 후 전 배우자의 잘못으로 인한 정신적 피해를 손해배상으로 청구하면 재산분할 청구도 별도로 할 수 있나요?,839|843,854|904|866|893|808,0.0,0.979
+k070,korean_family_law,simple,제808조에서 미성년자가 혼인하려면 누구의 동의를 받아야 하는가?,808,808|870|871|950|951,1.0,0.497
+k071,korean_family_law,simple,제818조에 따라 중혼의 취소를 청구할 수 있는 자는 누구인가?,818,870|866|871|873|874,0.0,0.543
+k072,korean_family_law,simple,제831조에서 부부의 특유재산은 어떻게 관리되는가?,831,846|908|839|874|908,0.0,0.39
+k073,korean_family_law,simple,제832조에 따라 부부 일방이 가사에 관한 법률행위를 한 경우 다른 일방의 책임은?,832,839|926|920|878|874,0.0,0.68
+k074,korean_family_law,simple,제838조에 따른 사기 또는 강박에 의한 이혼 의사표시 취소 절차는?,838,904|908|835|885|869,0.0,0.594
+k075,korean_family_law,simple,제841조에서 부정으로 인한 이혼청구권은 언제 소멸하는가?,841,904|959,0.0,0.456
+k076,korean_family_law,simple,제848조에 따라 피성년후견인의 친생부인의 소는 누가 제기할 수 있는가?,848,848|847|847|947|856,1.0,0.544
+k077,korean_family_law,simple,제852조에 따른 친생부인권 소멸 요건은 무엇인가?,852,907|889|893|891|852,1.0,0.388
+k078,korean_family_law,simple,제855조에서 혼인 외 출생자는 누가 인지할 수 있는가?,855,856|817|844|808|808,0.0,0.54
+k079,korean_family_law,crossref,미성년자가 부모의 동의 없이 혼인한 경우 법적 효력은 어떻게 되는가?,808,867|871|870|870|870,0.0,0.668
+k080,korean_family_law,crossref,부부 일방이 일상 가사 채무에 대해 제3자에게 다른 일방의 책임이 없음을 명시한 경우 연대책임 여부는?,832,839|959|908|837|920,0.0,0.953
+k081,korean_family_law,crossref,자(子)가 사망한 후에도 친생부인의 소를 제기할 수 있는 경우는?,849,847|848|847|851|837,0.0,0.65
+k082,korean_family_law,crossref,유언으로 친생부인 의사를 표시한 경우 소를 제기하는 자는 누구인가?,850,852|848|940|851|947,0.0,0.534
+k083,korean_family_law,crossref,부(夫)가 자(子) 출생 전 사망한 경우 친생부인의 소 제기 가능 여부는?,851,851|847|847|854|837,1.0,1.102
+k084,korean_family_law,multihop,"미성년자 혼인 시 부모가 모두 동의권을 행사할 수 없을 때는 누구의 동의를 받아야 하며, 이를 위반한 혼인의 취소는 언제까지 가능한가?",808,808|870|837|869|951,1.0,1.35
+k085,korean_family_law,multihop,부(夫)가 사기로 이혼의사를 표시한 후 6개월이 경과한 경우 취소청구권은 어떻게 되는가?,838|841,851|850|954|847|847,0.0,0.791
+k086,korean_family_law,semantic,부부 중 한 명이 혼자 가족 생활에 필요한 물건을 구입하면 배우자도 그 대금을 갚아야 하는가?,832,884|874|940|946|826,0.0,0.834
+k087,korean_family_law,semantic,결혼하지 않은 부모 사이에서 태어난 자녀가 나중에 부모가 결혼하면 어떤 법적 지위를 갖게 되는가?,855,808|882|867|867|869,0.0,0.805
+v001,viet_family_law,simple,Điều 8 quy định độ tuổi kết hôn tối thiểu là bao nhiêu?,8,8|11|48|10|50,1.0,11.446
+v002,viet_family_law,simple,Điều 55 quy định điều kiện để vợ chồng thuận tình ly hôn là gì?,55,55|62|32|48|60,1.0,0.398
+v003,viet_family_law,simple,Điều 56 quy định khi nào tòa án chấp nhận ly hôn theo yêu cầu một bên?,56,56|62|53|128|101,1.0,0.743
+v004,viet_family_law,simple,Điều 33 quy định tài sản chung của vợ chồng bao gồm những gì?,33,48|43|28|41|33,1.0,1.055
+v005,viet_family_law,simple,Điều 59 quy định nguyên tắc chia tài sản khi ly hôn như thế nào?,59,62|59|61|48|38,1.0,0.578
+v006,viet_family_law,simple,Điều 81 quy định quyền nuôi con sau khi ly hôn thuộc về ai?,81,58|81|82|62|50,1.0,0.407
+v007,viet_family_law,simple,Điều 82 quy định nghĩa vụ cấp dưỡng của cha/mẹ không trực tiếp nuôi con là gì?,82,83|82|81|84|118,1.0,0.643
+v008,viet_family_law,simple,Điều 126 quy định điều kiện kết hôn có yếu tố nước ngoài như thế nào?,126,126|130|121|128|122,1.0,0.435
+v009,viet_family_law,simple,Điều 51 quy định ai có quyền yêu cầu giải quyết ly hôn?,51,56|51|53|82|62,1.0,0.463
+v010,viet_family_law,simple,Điều 17 quy định nguyên tắc bình đẳng giữa vợ và chồng như thế nào?,17,17|29|59|14|107,1.0,0.427
+v023,viet_family_law,simple,"Điều 21 quy định nghĩa vụ của vợ chồng về danh dự, nhân phẩm của nhau là gì?",21,21|85|3|15|14,1.0,0.576
+v024,viet_family_law,simple,Điều 84 quy định khi nào có thể thay đổi người trực tiếp nuôi con sau ly hôn?,84,84|83|82|81|62,1.0,0.667
+v025,viet_family_law,simple,Điều 63 quy định quyền lưu cư của vợ hoặc chồng khi ly hôn như thế nào?,63,63|59|62|12|67,1.0,0.674
+v026,viet_family_law,simple,"Điều 43 quy định tài sản riêng của vợ, chồng bao gồm những gì?",43,43|48|75|41|45,1.0,0.565
+v027,viet_family_law,simple,Điều 123 quy định thẩm quyền giải quyết vụ việc hôn nhân có yếu tố nước ngoài thuộc về cơ quan nào?,123,123|128|126|125|130,1.0,1.083
+v011,viet_family_law,crossref,Kết hôn trái pháp luật bị hủy thì hệ quả pháp lý là gì?,8|10|11,12|10|11|67|13,0.6667,0.487
+v012,viet_family_law,crossref,"Sau khi ly hôn, vợ chồng chia tài sản và giải quyết quyền nuôi con theo nguyên tắc nào?",55|59|81,59|62|48|67|60,0.3333,0.52
+v013,viet_family_law,crossref,Người Hàn Quốc kết hôn với người Việt Nam phải tuân theo những quy định pháp luật nào?,122|126,126|8|122|121|127,1.0,0.464
+v014,viet_family_law,crossref,Cha/mẹ không trực tiếp nuôi con sau ly hôn có quyền thăm con không và nghĩa vụ cấp dưỡng ra sao?,82|83,82|83|81|118|84,1.0,0.542
+v015,viet_family_law,crossref,Tài sản riêng của vợ hoặc chồng khác tài sản chung như thế nào?,33|43|45,59|46|44|62|40,0.0,0.358
+v028,viet_family_law,crossref,"Vợ chồng bị bạo lực gia đình, muốn ly hôn và thay đổi người nuôi con cần làm gì?",56|81|84,56|51|84|3|24,0.6667,0.461
+v029,viet_family_law,crossref,Pháp luật nào áp dụng và tòa án nào có thẩm quyền khi cặp vợ chồng Hàn-Việt ly hôn tại Việt Nam?,122|123,130|123|127|122|125,1.0,0.686
+v030,viet_family_law,crossref,"Khi ly hôn, căn nhà chung và quyền lưu cư được giải quyết như thế nào?",59|63,63|62|123|56|12,0.5,0.397
+v016,viet_family_law,multihop,"Vợ chồng Hàn-Việt ly hôn tại Việt Nam: luật nào áp dụng, tòa nào có thẩm quyền, và tài sản chia theo nguyên tắc nào?",122|123|59,130|122|62|59|127,0.6667,0.629
+v017,viet_family_law,multihop,"Người chồng Hàn Quốc bạo hành vợ Việt Nam, vợ muốn ly hôn đơn phương và giành quyền nuôi con — cần căn cứ pháp lý nào?",56|81|84,56|3|24|121|51,0.3333,0.714
+v018,viet_family_law,multihop,"Nam 19 tuổi muốn kết hôn với nữ 17 tuổi: có được không, nếu vi phạm thì ai có quyền yêu cầu hủy và hủy như thế nào?",8|10|11,10|3|8|14|130,0.6667,0.808
+v031,viet_family_law,multihop,"Vợ chồng ly hôn: tài sản chung và tài sản riêng được phân chia như thế nào, nhà ở xử lý ra sao?",33|43|59|63,62|59|61|67|66,0.25,0.675
+v019,viet_family_law,semantic,Vợ chồng ly hôn thì ai được nuôi con?,81,82|55|62|67|56,0.0,0.313
+v020,viet_family_law,semantic,Người nước ngoài lấy người Việt Nam có được phép không?,126,127|126|122|128|121,1.0,0.308
+v021,viet_family_law,semantic,Chồng không cho vợ tiếp xúc với gia đình thì có vi phạm luật không?,21,62|56|81|59|3,0.0,0.4
+v022,viet_family_law,semantic,"Khi ly hôn, ngôi nhà đang ở thuộc về ai?",59|61,63|52|31|82|127,0.0,0.263
+v032,viet_family_law,semantic,Hai vợ chồng mua nhà trong thời kỳ hôn nhân nhưng chỉ đứng tên một người — khi ly hôn ngôi nhà thuộc về ai?,33|59,63|26|31|62|42,0.0,0.725
+v033,viet_family_law,semantic,"Bố mẹ ly hôn, con nhỏ muốn ở với ai thì được ở với người đó không?",81,127|82|67|63|62,0.0,0.456
+v034,viet_family_law,semantic,Vợ chồng người Hàn-Việt ly hôn thì con cái theo pháp luật nước nào?,122|81,127|123|130|126|62,0.0,0.639
+v035,viet_family_law,crossref,"Sau khi ly hôn, cha mẹ không trực tiếp nuôi con có những quyền và nghĩa vụ gì đối với con?",81|82,82|83|81|84|62,1.0,0.638
+v036,viet_family_law,crossref,Nam nữ chung sống như vợ chồng nhưng không đăng ký kết hôn thì quan hệ tài sản và con cái được giải quyết như thế nào khi họ chia tay?,14|15|16,14|16|130|15|62,1.0,0.774
+v037,viet_family_law,crossref,Vợ hoặc chồng có quyền đơn phương yêu cầu ly hôn trong trường hợp nào và căn cứ nào được chấp nhận?,56|58,56|24|62|53|59,0.5,0.558
+v038,viet_family_law,crossref,"Thỏa thuận mang thai hộ vì mục đích nhân đạo phải có nội dung gì, và quyền nghĩa vụ của bên mang thai hộ được quy định ra sao?",96|97|98,96|98|94|95|97,1.0,0.714
+v039,viet_family_law,crossref,"Quyền yêu cầu xác định cha, mẹ, con thuộc về những ai và thẩm quyền giải quyết tranh chấp là tòa án nào?",101|102,101|128|99|123|60,0.5,0.632
+v040,viet_family_law,multihop,"Chế độ tài sản vợ chồng theo luật định bao gồm những nguyên tắc nào, và khi nào vợ chồng được chia tài sản chung trong thời kỳ hôn nhân?",28|29|33,48|59|43|41|38,0.0,0.846
+v041,viet_family_law,multihop,"Khi vợ chồng ly hôn mà có nhà ở là tài sản chung, việc phân chia nhà ở và quyền lợi người ở lại được thực hiện như thế nào?",31|59|63,31|52|62|63|127,0.6667,1.003
+v042,viet_family_law,multihop,Xác định cha mẹ cho con sinh ra bằng kỹ thuật hỗ trợ sinh sản tuân theo nguyên tắc nào và khi có tranh chấp thì giải quyết ra sao?,93|94|101,93|99|100|95|97,0.3333,0.777
+v043,viet_family_law,multihop,"Sau khi ly hôn, nếu người trực tiếp nuôi con có điều kiện thay đổi, quyền thăm nom con và nghĩa vụ cấp dưỡng của người kia có thay đổi không?",81|82|84,84|82|116|83|81,1.0,0.791
+v044,viet_family_law,multihop,"Trường hợp ly hôn có yếu tố nước ngoài giữa người Hàn Quốc và người Việt Nam, pháp luật nước nào được áp dụng và tòa án Việt Nam có thẩm quyền không?",122|127,122|121|128|127|130,1.0,0.828
+v045,viet_family_law,simple,Điều 19 Luật Hôn nhân và Gia đình quy định về tình nghĩa vợ chồng như thế nào?,19,19|62|14|15|107,1.0,0.453
+v046,viet_family_law,simple,Điều 17 quy định như thế nào về quyền bình đẳng giữa vợ và chồng trong hôn nhân?,17,17|29|15|14|16,1.0,0.448
+v047,viet_family_law,simple,Vợ chồng có quyền chọn nơi cư trú như thế nào theo quy định tại Điều 20?,20,20|129|123|127|28,1.0,0.427
+v048,viet_family_law,simple,Điều 96 quy định những điều kiện nào để được mang thai hộ vì mục đích nhân đạo?,96,94|95|96|98|99,1.0,0.439
+v049,viet_family_law,semantic,Vợ chồng sống ở hai nơi khác nhau thì khi bán tài sản chung có cần có chữ ký của cả hai người không?,30|31,127|62|130|31|16,0.5,0.608
+v050,viet_family_law,semantic,"Hai người yêu nhau và sống chung nhưng chưa đăng ký kết hôn, nếu chia tay thì tiền bạc và đồ dùng họ mua chung thuộc về ai?",14|16,14|62|3|15|16,1.0,0.705
+v051,viet_family_law,semantic,"Khi không xác định được cha của đứa trẻ, mẹ hoặc con có thể yêu cầu tòa xác định cha theo trình tự nào?",102,97|89|102|99|101,1.0,0.594
+v052,viet_family_law,simple,"Theo Điều 9, việc kết hôn phải được thực hiện bằng cách nào để có giá trị pháp lý?",9,9|59|96|62|11,1.0,0.655
+v053,viet_family_law,simple,Điều 12 quy định hậu quả pháp lý khi hủy kết hôn trái pháp luật là gì?,12,12|10|11|14|67,1.0,0.842
+v054,viet_family_law,simple,"Theo Điều 22, vợ chồng có nghĩa vụ gì đối với quyền tự do tín ngưỡng của nhau?",22,22|21|14|60|19,1.0,0.491
+v055,viet_family_law,simple,Điều 35 quy định những trường hợp nào cần có thỏa thuận bằng văn bản khi định đoạt tài sản chung?,35,35|38|39|77|47,1.0,0.532
+v056,viet_family_law,simple,"Theo Điều 37, vợ chồng có những nghĩa vụ chung về tài sản nào?",37,37|45|60|48|27,1.0,0.358
+v057,viet_family_law,simple,Điều 38 quy định việc chia tài sản chung trong thời kỳ hôn nhân như thế nào?,38,38|41|43|39|40,1.0,0.429
+v058,viet_family_law,crossref,"Khi hôn nhân trái pháp luật bị hủy, quan hệ tài sản giữa hai bên được giải quyết theo điều nào?",12,12|11|67|10|62,1.0,0.686
+v059,viet_family_law,crossref,Vợ chồng kinh doanh chung thì ai là người đại diện hợp pháp theo Điều 25?,25,25|26|73|64|66,1.0,0.662
+v060,viet_family_law,crossref,"Khi tài sản chung chỉ ghi tên một bên vợ hoặc chồng, bên đó có thể đơn phương thực hiện giao dịch không theo Điều 26?",26|24,26|24|27|32|36,1.0,0.866
+v061,viet_family_law,crossref,"Khi vợ chồng đưa tài sản chung vào kinh doanh theo Điều 36, thỏa thuận đó phải thực hiện như thế nào?",36|35,36|25|64|59|46,0.5,0.596
+v062,viet_family_law,multihop,Thỏa thuận chia tài sản chung trong hôn nhân có hiệu lực từ thời điểm nào và tài sản được chia sau đó có tư cách gì?,38|39|40,39|41|67|40|59,0.6667,0.697
+v063,viet_family_law,semantic,"Nếu vợ tự mình ký hợp đồng mua hàng phục vụ sinh hoạt gia đình, chồng có phải trả nợ đó không?",27|37,44|42|14|3|32,0.0,0.555
